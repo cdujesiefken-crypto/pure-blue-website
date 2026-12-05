@@ -1,0 +1,256 @@
+{
+  "url": "https://www.pure-blue.de/blog",
+  "title": "Blog | Pure Blue",
+  "meta_description": null,
+  "meta_robots": null,
+  "canonical": "https://www.pure-blue.de/blog",
+  "lang": "de",
+  "og": {
+    "og:title": "Blog | Pure Blue",
+    "og:url": "https://www.pure-blue.de/blog",
+    "og:site_name": "Pure Blue",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Blog | Pure Blue"
+  },
+  "hreflang": [],
+  "jsonld": [],
+  "blocks": [
+    {
+      "tag": "p",
+      "text": "Beyond Boardrooms"
+    },
+    {
+      "tag": "li",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "li",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "li",
+      "text": "Executives"
+    },
+    {
+      "tag": "p",
+      "text": "Executives"
+    },
+    {
+      "tag": "li",
+      "text": "Unternehmen"
+    },
+    {
+      "tag": "p",
+      "text": "Unternehmen"
+    },
+    {
+      "tag": "li",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "li",
+      "text": "All Posts"
+    },
+    {
+      "tag": "h1",
+      "text": "All Posts"
+    },
+    {
+      "tag": "h2",
+      "text": "Strategische Beratung für erfolgreiche Offboarding-Prozesse"
+    },
+    {
+      "tag": "h2",
+      "text": "B2B Consulting: Optimierung der Mitarbeiterabgänge"
+    },
+    {
+      "tag": "h2",
+      "text": "Dignifizierte Exekutive-Transitions: Ein Leitfaden für Unternehmen"
+    },
+    {
+      "tag": "p",
+      "text": "Wenn das Müssen endet, beginnt das Sein."
+    },
+    {
+      "tag": "p",
+      "text": "Cookies"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "© 2026 Pure Blue GmbH"
+    },
+    {
+      "tag": "p",
+      "text": "Adresse"
+    },
+    {
+      "tag": "p",
+      "text": "Pure Blue GmbH"
+    },
+    {
+      "tag": "p",
+      "text": "Roybergschneise 18"
+    },
+    {
+      "tag": "p",
+      "text": "21266 Jesteburg"
+    },
+    {
+      "tag": "p",
+      "text": "​Linkedin"
+    },
+    {
+      "tag": "p",
+      "text": "E-Mail"
+    },
+    {
+      "tag": "p",
+      "text": "cd@pure-blue.de"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "All Posts"
+    },
+    {
+      "tag": "h2",
+      "text": "Strategische Beratung für erfolgreiche Offboarding-Prozesse"
+    },
+    {
+      "tag": "h2",
+      "text": "B2B Consulting: Optimierung der Mitarbeiterabgänge"
+    },
+    {
+      "tag": "h2",
+      "text": "Dignifizierte Exekutive-Transitions: Ein Leitfaden für Unternehmen"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_29e5cf08999e434c9d71eb167eef5e4d~mv2.png/v1/fill/w_333,h_250,fp_0.50_0.50,q_35,blur_30,enc_avif,quality_auto/2733d3_29e5cf08999e434c9d71eb167eef5e4d~mv2.webp",
+      "alt": "Strategische Beratung für erfolgreiche Offboarding-Prozesse",
+      "width": null,
+      "height": null,
+      "original": "https://static.wixstatic.com/media/2733d3_29e5cf08999e434c9d71eb167eef5e4d~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_45559673a0a24a9db42694629fd28d1c~mv2.png/v1/fill/w_333,h_250,fp_0.50_0.50,q_35,blur_30,enc_avif,quality_auto/2733d3_45559673a0a24a9db42694629fd28d1c~mv2.webp",
+      "alt": "B2B Consulting: Optimierung der Mitarbeiterabgänge",
+      "width": null,
+      "height": null,
+      "original": "https://static.wixstatic.com/media/2733d3_45559673a0a24a9db42694629fd28d1c~mv2.png"
+    },
+    {
+      "src": "https://static.wixstatic.com/media/2733d3_f43ef502cd3f4cbc9402993c8827bea6~mv2.png/v1/fill/w_333,h_250,fp_0.50_0.50,q_35,blur_30,enc_avif,quality_auto/2733d3_f43ef502cd3f4cbc9402993c8827bea6~mv2.webp",
+      "alt": "Dignifizierte Exekutive-Transitions: Ein Leitfaden für Unternehmen",
+      "width": null,
+      "height": null,
+      "original": "https://static.wixstatic.com/media/2733d3_f43ef502cd3f4cbc9402993c8827bea6~mv2.png"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/executives",
+      "text": "Executives"
+    },
+    {
+      "href": "/unternehmen",
+      "text": "Unternehmen"
+    },
+    {
+      "href": "/kontakt",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/blog",
+      "text": "All Posts"
+    },
+    {
+      "href": "/post/strategische-beratung-für-erfolgreiche-offboarding-prozesse",
+      "text": "Strategische Beratung für erfolgreiche Offboarding-Prozesse"
+    },
+    {
+      "href": "/post/b2b-consulting-optimierung-der-mitarbeiterabgänge",
+      "text": "B2B Consulting: Optimierung der Mitarbeiterabgänge"
+    },
+    {
+      "href": "/post/dignifizierte-exekutive-transitions-ein-leitfaden-für-unternehmen",
+      "text": "Dignifizierte Exekutive-Transitions: Ein Leitfaden für Unternehmen"
+    },
+    {
+      "href": "/cookies",
+      "text": "Cookies"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/kontakt",
+      "text": "Kontakt"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://www.linkedin.com/in/carsten-dujesiefken-57382964/",
+      "text": "​Linkedin"
+    },
+    {
+      "href": "mailto:cd@pure-blue.de",
+      "text": "cd@pure-blue.de"
+    }
+  ],
+  "path": "/blog",
+  "status": 200,
+  "final_url": "https://www.pure-blue.de/blog",
+  "in_sitemap": true,
+  "lastmod": "2026-03-18"
+}

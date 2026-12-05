@@ -1,0 +1,182 @@
+[
+  {
+    "path": "/branchenkategorien/handel",
+    "file": "branchenkategorien__handel",
+    "title": "Modul 1",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-01-14",
+    "words": 211,
+    "images": 0
+  },
+  {
+    "path": "/branchenkategorien/sicherheit",
+    "file": "branchenkategorien__sicherheit",
+    "title": "Modul 2",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-01-14",
+    "words": 226,
+    "images": 0
+  },
+  {
+    "path": "/branchenkategorien/ernährung",
+    "file": "branchenkategorien__ernährung",
+    "title": "Modul 3",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-01-14",
+    "words": 211,
+    "images": 0
+  },
+  {
+    "path": "/einblicke/horizontale-ebene",
+    "file": "einblicke__horizontale-ebene",
+    "title": "Die Horizontale als Struktur",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-01-19",
+    "words": 76,
+    "images": 1
+  },
+  {
+    "path": "/einblicke/vertikale-ebene",
+    "file": "einblicke__vertikale-ebene",
+    "title": "Die Vertikale als Tiefe",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-01-19",
+    "words": 81,
+    "images": 1
+  },
+  {
+    "path": "/blog",
+    "file": "blog",
+    "title": "Blog | Pure Blue",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 62,
+    "images": 3
+  },
+  {
+    "path": "/unternehmen",
+    "file": "unternehmen",
+    "title": "Für Unternehmen Executive Transitions & Corporate Offboarding mit der Pure Blue GmbH",
+    "description": "Hier erfahren HR-Entscheider und Firmen-Chefs, wie sie ihre Executive Transitions & das Corporate Offboarding mit der Pure Blue GmbH verbessern können.",
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 520,
+    "images": 6
+  },
+  {
+    "path": "/book-online",
+    "file": "book-online",
+    "title": "Online buchen | Pure Blue",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 42,
+    "images": 0
+  },
+  {
+    "path": "/impressum",
+    "file": "impressum",
+    "title": "Impressum | Pure Blue GmbH von Carsten Dujesiefken",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 60,
+    "images": 0
+  },
+  {
+    "path": "/über-uns",
+    "file": "über-uns",
+    "title": "Über uns | Pure Blue GmbH von Carsten Dujesiefken",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 762,
+    "images": 8
+  },
+  {
+    "path": "/cookies",
+    "file": "cookies",
+    "title": "Cookies | Pure Blue GmbH von Carsten Dujesiefken",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 378,
+    "images": 0
+  },
+  {
+    "path": "/",
+    "file": "index",
+    "title": "Executive Transitions & Corporate Offboarding | Pure Blue GmbH von Carsten Dujesiefken",
+    "description": "Carsten Dujesiefken bietet Firmen und Executives die Begleitung bei Transitions & Corporate Offboarding mit seiner Pure Blue GmbH",
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 697,
+    "images": 6
+  },
+  {
+    "path": "/kontakt",
+    "file": "kontakt",
+    "title": "Kontakt | Pure Blue GmbH von Carsten Dujesiefken",
+    "description": null,
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 132,
+    "images": 1
+  },
+  {
+    "path": "/executives",
+    "file": "executives",
+    "title": "Executives | Pure Blue GmbH von Carsten Dujesiefken",
+    "description": "Als Executive erklären wir ihnen hier, wie wir sie in ihrem Offboarding begleiten.",
+    "in_sitemap": true,
+    "lastmod": "2026-03-18",
+    "words": 725,
+    "images": 6
+  },
+  {
+    "path": "/datenschutz",
+    "file": "datenschutz",
+    "title": "Datenschutz | Pure Blue GmbH von Carsten Dujesiefken",
+    "description": null,
+    "in_sitemap": false,
+    "lastmod": null,
+    "words": 2058,
+    "images": 0
+  },
+  {
+    "path": "/post/strategische-beratung-für-erfolgreiche-offboarding-prozesse",
+    "file": "post__strategische-beratung-für-erfolgreiche-offboarding-prozesse",
+    "title": "Strategische Beratung für erfolgreiche Offboarding-Prozesse",
+    "description": null,
+    "in_sitemap": false,
+    "lastmod": null,
+    "words": 1145,
+    "images": 1
+  },
+  {
+    "path": "/post/b2b-consulting-optimierung-der-mitarbeiterabgänge",
+    "file": "post__b2b-consulting-optimierung-der-mitarbeiterabgänge",
+    "title": "B2B Consulting: Optimierung der Mitarbeiterabgänge",
+    "description": null,
+    "in_sitemap": false,
+    "lastmod": null,
+    "words": 1061,
+    "images": 1
+  },
+  {
+    "path": "/post/dignifizierte-exekutive-transitions-ein-leitfaden-für-unternehmen",
+    "file": "post__dignifizierte-exekutive-transitions-ein-leitfaden-für-unternehmen",
+    "title": "Dignifizierte Exekutive-Transitions: Ein Leitfaden für Unternehmen",
+    "description": null,
+    "in_sitemap": false,
+    "lastmod": null,
+    "words": 832,
+    "images": 1
+  }
+]

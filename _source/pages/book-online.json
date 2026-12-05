@@ -1,0 +1,181 @@
+{
+  "url": "https://www.pure-blue.de/book-online",
+  "title": "Online buchen | Pure Blue",
+  "meta_description": null,
+  "meta_robots": null,
+  "canonical": "https://www.pure-blue.de/book-online",
+  "lang": "de",
+  "og": {
+    "og:title": "Online buchen | Pure Blue",
+    "og:url": "https://www.pure-blue.de/book-online",
+    "og:site_name": "Pure Blue",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Online buchen | Pure Blue"
+  },
+  "hreflang": [],
+  "jsonld": [],
+  "blocks": [
+    {
+      "tag": "p",
+      "text": "Beyond Boardrooms"
+    },
+    {
+      "tag": "li",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "li",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "li",
+      "text": "Executives"
+    },
+    {
+      "tag": "p",
+      "text": "Executives"
+    },
+    {
+      "tag": "li",
+      "text": "Unternehmen"
+    },
+    {
+      "tag": "p",
+      "text": "Unternehmen"
+    },
+    {
+      "tag": "li",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Wenn das Müssen endet, beginnt das Sein."
+    },
+    {
+      "tag": "p",
+      "text": "Cookies"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "© 2026 Pure Blue GmbH"
+    },
+    {
+      "tag": "p",
+      "text": "Adresse"
+    },
+    {
+      "tag": "p",
+      "text": "Pure Blue GmbH"
+    },
+    {
+      "tag": "p",
+      "text": "Roybergschneise 18"
+    },
+    {
+      "tag": "p",
+      "text": "21266 Jesteburg"
+    },
+    {
+      "tag": "p",
+      "text": "​Linkedin"
+    },
+    {
+      "tag": "p",
+      "text": "E-Mail"
+    },
+    {
+      "tag": "p",
+      "text": "cd@pure-blue.de"
+    }
+  ],
+  "headings": [],
+  "images": [],
+  "internal_links": [
+    {
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/executives",
+      "text": "Executives"
+    },
+    {
+      "href": "/unternehmen",
+      "text": "Unternehmen"
+    },
+    {
+      "href": "/kontakt",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/cookies",
+      "text": "Cookies"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/kontakt",
+      "text": "Kontakt"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://www.linkedin.com/in/carsten-dujesiefken-57382964/",
+      "text": "​Linkedin"
+    },
+    {
+      "href": "mailto:cd@pure-blue.de",
+      "text": "cd@pure-blue.de"
+    }
+  ],
+  "path": "/book-online",
+  "status": 200,
+  "final_url": "https://www.pure-blue.de/book-online",
+  "in_sitemap": true,
+  "lastmod": "2026-03-18"
+}

@@ -1,0 +1,289 @@
+{
+  "url": "https://www.pure-blue.de/branchenkategorien/ernährung",
+  "title": "Modul 3",
+  "meta_description": null,
+  "meta_robots": null,
+  "canonical": "https://www.pure-blue.de/branchenkategorien/ern%C3%A4hrung",
+  "lang": "de",
+  "og": {
+    "og:title": "Modul 3",
+    "og:url": "https://www.pure-blue.de/branchenkategorien/ern%C3%A4hrung",
+    "og:site_name": "Pure Blue",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Modul 3"
+  },
+  "hreflang": [],
+  "jsonld": [
+    {},
+    {}
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "text": "Beyond Boardrooms"
+    },
+    {
+      "tag": "li",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "li",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "li",
+      "text": "Executives"
+    },
+    {
+      "tag": "p",
+      "text": "Executives"
+    },
+    {
+      "tag": "li",
+      "text": "Unternehmen"
+    },
+    {
+      "tag": "p",
+      "text": "Unternehmen"
+    },
+    {
+      "tag": "li",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "h1",
+      "text": "Modul 3"
+    },
+    {
+      "tag": "h2",
+      "text": "Hintergrund"
+    },
+    {
+      "tag": "p",
+      "text": "Dieses Element ist mit einem Textfeld der Content-Sammlung verknüpft. Doppelklicke und füge Inhalt hinzu. Klicke links im „+“-Panel auf das Symbol der Content-Verwaltung."
+    },
+    {
+      "tag": "p",
+      "text": "Dieses Element ist mit einem Textfeld der Content-Sammlung verknüpft. Doppelklicke, was du bearbeiten möchtest und wähle „Inhalt ändern“, um die Sammlung zu öffnen. Um alle Sammlungen anzusehen und zu verwalten, klicke links im „+“-Panel auf das Symbol der Content-Verwaltung. Dort kannst du Elemente aktualisieren, Felder hinzufügen und dynamische Seiten erstellen."
+    },
+    {
+      "tag": "p",
+      "text": "Deine Content-Sammlung verfügt bereits über Felder und Inhalte. Füge eigene hinzu, indem du Felder bearbeitest oder CSV-Daten importierst. Du kannst Felder erstellen für Rich Content, Bilder, Videos und mehr."
+    },
+    {
+      "tag": "p",
+      "text": "Verwende Eingabe-Elemente wie benutzerdefinierte Formulare und Felder, um Infos von Website-Besuchern zu sammeln und in deiner Content-Verwaltung zu speichern. Alle deine Elemente sollten mit Daten verbunden sein. Sieh dir eine Website-Vorschau an, um alles zu überprüfen."
+    },
+    {
+      "tag": "h2",
+      "text": "Fallstudie"
+    },
+    {
+      "tag": "h3",
+      "text": "Das Problem"
+    },
+    {
+      "tag": "li",
+      "text": "Doppelklicke und füge Inhalt hinzu."
+    },
+    {
+      "tag": "p",
+      "text": "Doppelklicke und füge Inhalt hinzu."
+    },
+    {
+      "tag": "h3",
+      "text": "Unsere Lösung"
+    },
+    {
+      "tag": "h2",
+      "text": "Bezogene Einblicke"
+    },
+    {
+      "tag": "p",
+      "text": "15.1.26"
+    },
+    {
+      "tag": "p",
+      "text": "Die Horizontale als Struktur"
+    },
+    {
+      "tag": "p",
+      "text": "Wir beherrschen die Business-Logik."
+    },
+    {
+      "tag": "button",
+      "text": "Zurück"
+    },
+    {
+      "tag": "button",
+      "text": "Weiter"
+    },
+    {
+      "tag": "p",
+      "text": "Wenn das Müssen endet, beginnt das Sein."
+    },
+    {
+      "tag": "p",
+      "text": "Cookies"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "© 2026 Pure Blue GmbH"
+    },
+    {
+      "tag": "p",
+      "text": "Adresse"
+    },
+    {
+      "tag": "p",
+      "text": "Pure Blue GmbH"
+    },
+    {
+      "tag": "p",
+      "text": "Roybergschneise 18"
+    },
+    {
+      "tag": "p",
+      "text": "21266 Jesteburg"
+    },
+    {
+      "tag": "p",
+      "text": "​Linkedin"
+    },
+    {
+      "tag": "p",
+      "text": "E-Mail"
+    },
+    {
+      "tag": "p",
+      "text": "cd@pure-blue.de"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Modul 3"
+    },
+    {
+      "tag": "h2",
+      "text": "Hintergrund"
+    },
+    {
+      "tag": "h2",
+      "text": "Fallstudie"
+    },
+    {
+      "tag": "h3",
+      "text": "Das Problem"
+    },
+    {
+      "tag": "h3",
+      "text": "Unsere Lösung"
+    },
+    {
+      "tag": "h2",
+      "text": "Bezogene Einblicke"
+    }
+  ],
+  "images": [],
+  "internal_links": [
+    {
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/executives",
+      "text": "Executives"
+    },
+    {
+      "href": "/unternehmen",
+      "text": "Unternehmen"
+    },
+    {
+      "href": "/kontakt",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/einblicke/horizontale-ebene",
+      "text": "Weiterlesen"
+    },
+    {
+      "href": "/executives",
+      "text": "Branchen"
+    },
+    {
+      "href": "/cookies",
+      "text": "Cookies"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/kontakt",
+      "text": "Kontakt"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "https://de.wix.com/templateslp/links",
+      "text": "Weiterlesen"
+    },
+    {
+      "href": "https://www.linkedin.com/in/carsten-dujesiefken-57382964/",
+      "text": "​Linkedin"
+    },
+    {
+      "href": "mailto:cd@pure-blue.de",
+      "text": "cd@pure-blue.de"
+    }
+  ],
+  "path": "/branchenkategorien/ernährung",
+  "status": 200,
+  "final_url": "https://www.pure-blue.de/branchenkategorien/ern%C3%A4hrung",
+  "in_sitemap": true,
+  "lastmod": "2026-01-14"
+}

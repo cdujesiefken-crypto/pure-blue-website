@@ -1,0 +1,254 @@
+{
+  "url": "https://www.pure-blue.de/kontakt",
+  "title": "Kontakt | Pure Blue GmbH von Carsten Dujesiefken",
+  "meta_description": null,
+  "meta_robots": null,
+  "canonical": "https://www.pure-blue.de/kontakt",
+  "lang": "de",
+  "og": {
+    "og:title": "Kontakt | Pure Blue GmbH von Carsten Dujesiefken",
+    "og:url": "https://www.pure-blue.de/kontakt",
+    "og:site_name": "Pure Blue",
+    "og:type": "website"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Kontakt | Pure Blue GmbH von Carsten Dujesiefken"
+  },
+  "hreflang": [],
+  "jsonld": [],
+  "blocks": [
+    {
+      "tag": "p",
+      "text": "Beyond Boardrooms"
+    },
+    {
+      "tag": "li",
+      "text": "Home"
+    },
+    {
+      "tag": "p",
+      "text": "Home"
+    },
+    {
+      "tag": "li",
+      "text": "Über uns"
+    },
+    {
+      "tag": "p",
+      "text": "Über uns"
+    },
+    {
+      "tag": "li",
+      "text": "Executives"
+    },
+    {
+      "tag": "p",
+      "text": "Executives"
+    },
+    {
+      "tag": "li",
+      "text": "Unternehmen"
+    },
+    {
+      "tag": "p",
+      "text": "Unternehmen"
+    },
+    {
+      "tag": "li",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "p",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "li",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Mehr"
+    },
+    {
+      "tag": "p",
+      "text": "Der Beginn"
+    },
+    {
+      "tag": "p",
+      "text": "des Dialogs"
+    },
+    {
+      "tag": "p",
+      "text": "Ein komplexer Übergang beginnt mit Resonanz und gegenseitigem Vertrauen. Wir schaffen den Raum für Themen, die keine öffentliche Bühne vertragen. Ob als persönliche Weichenstellung oder als institutionelle Notwendigkeit – das erste Gespräch dient der Klärung des gemeinsamen Rahmens."
+    },
+    {
+      "tag": "h1",
+      "text": "Der direkte Weg"
+    },
+    {
+      "tag": "p",
+      "text": "Für eine erste Einordnung Ihres Anliegens oder zur Vereinbarung eines vertraulichen Termins erreichen Sie uns idealerweise per Mail oder Telefon. Natürlich wahren wir bei jeder Form der Kontaktaufnahme die absolute Vertraulichkeit Ihrer Identität und Ihrer Situation."
+    },
+    {
+      "tag": "h2",
+      "text": "Unser Büro"
+    },
+    {
+      "tag": "h3",
+      "text": "Jesteburg"
+    },
+    {
+      "tag": "p",
+      "text": "Adresse"
+    },
+    {
+      "tag": "p",
+      "text": "Pure Blue GmbH"
+    },
+    {
+      "tag": "p",
+      "text": "Roybergschneise 18"
+    },
+    {
+      "tag": "p",
+      "text": "21266 Jesteburg"
+    },
+    {
+      "tag": "p",
+      "text": "E-Mail"
+    },
+    {
+      "tag": "p",
+      "text": "Tel."
+    },
+    {
+      "tag": "p",
+      "text": "cd@pure-blue.de"
+    },
+    {
+      "tag": "p",
+      "text": "+49 (0) 41837735381"
+    },
+    {
+      "tag": "h2",
+      "text": "Kontakt"
+    },
+    {
+      "tag": "button",
+      "text": "Absenden"
+    },
+    {
+      "tag": "p",
+      "text": "Wenn das Müssen endet, beginnt das Sein."
+    },
+    {
+      "tag": "p",
+      "text": "Cookies"
+    },
+    {
+      "tag": "p",
+      "text": "Datenschutz"
+    },
+    {
+      "tag": "p",
+      "text": "Impressum"
+    },
+    {
+      "tag": "p",
+      "text": "© 2026 Pure Blue GmbH"
+    },
+    {
+      "tag": "p",
+      "text": "​Linkedin"
+    }
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Der direkte Weg"
+    },
+    {
+      "tag": "h2",
+      "text": "Unser Büro"
+    },
+    {
+      "tag": "h3",
+      "text": "Jesteburg"
+    },
+    {
+      "tag": "h2",
+      "text": "Kontakt"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://static.wixstatic.com/media/11062b_d19b87c357564d36bc6a6587387b75aa~mv2.jpg/v1/fill/w_59,h_88,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/11062b_d19b87c357564d36bc6a6587387b75aa~mv2.jpg",
+      "alt": "Crossing the Bridge",
+      "width": "980",
+      "height": "586",
+      "original": "https://static.wixstatic.com/media/11062b_d19b87c357564d36bc6a6587387b75aa~mv2.jpg"
+    }
+  ],
+  "internal_links": [
+    {
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/executives",
+      "text": "Executives"
+    },
+    {
+      "href": "/unternehmen",
+      "text": "Unternehmen"
+    },
+    {
+      "href": "/kontakt",
+      "text": "Kontakt"
+    },
+    {
+      "href": "/cookies",
+      "text": "Cookies"
+    },
+    {
+      "href": "/datenschutz",
+      "text": "Datenschutz"
+    },
+    {
+      "href": "/impressum",
+      "text": "Impressum"
+    },
+    {
+      "href": "/über-uns",
+      "text": "Über uns"
+    },
+    {
+      "href": "/kontakt",
+      "text": "Kontakt"
+    }
+  ],
+  "external_links": [
+    {
+      "href": "mailto:cd@pure-blue.de",
+      "text": "cd@pure-blue.de"
+    },
+    {
+      "href": "https://www.linkedin.com/in/carsten-dujesiefken-57382964/",
+      "text": "​Linkedin"
+    },
+    {
+      "href": "mailto:cd@pure-blue.de",
+      "text": "cd@pure-blue.de"
+    }
+  ],
+  "path": "/kontakt",
+  "status": 200,
+  "final_url": "https://www.pure-blue.de/kontakt",
+  "in_sitemap": true,
+  "lastmod": "2026-03-18"
+}
