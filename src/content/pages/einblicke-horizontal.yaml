@@ -1,0 +1,30 @@
+path: /einblicke/horizontale-ebene
+order: 35
+group: Einblicke
+nav: "Die Horizontale als Struktur"
+breadcrumb: [{ name: "Einblicke", path: /blog }]
+title: "Die horizontale Ebene: Struktur im Übergang | Pure Blue"
+description: "Das Pure Blue Prinzip, Teil 1: Finanzen, Recht, Übergabe und strategische Legacy beim Ausscheiden aus der Top-Position – mit Boardroom-Präzision geklärt."
+summary: "Die horizontale Ebene des Pure Blue Prinzips: Ausstiegsszenarien, Recht, finanzielle Sicherheit, Übergabe, Legacy."
+image: skyline-geschaeftsviertel
+h1: "Die Horizontale als Struktur"
+blocks:
+  - type: text
+    eyebrow: "Das Pure Blue Prinzip · Teil 1"
+    title: "Wir beherrschen die Business-Logik."
+    body: |
+      Wir klären Ihre Finanzen, Ihre strategische Legacy und Ihren operativen Exit mit der Präzision, die Sie aus dem Boardroom gewohnt sind.
+
+      Die horizontale Ebene ist der **sichtbare Prozess** eines Übergangs. Hier geht es um Fakten – und darum, dass Ihr System handlungsfähig bleibt.
+    list:
+      - "**Ausstiegsszenarien:** Zeitpunkt, Form und Etappen Ihres Ausscheidens"
+      - "**Recht:** Vertrag, Mandate, mögliche Konflikte – bei Bedarf mit Mediation"
+      - "**Finanzen:** persönliche finanzielle Sicherheit und Vermögensstrategie für die neue Lebensphase"
+      - "**Übergabe:** eine würdevolle, geordnete Übergabe von Verantwortung, Wissen und Beziehungen"
+      - "**Legacy:** was bleiben soll – im Unternehmen und darüber hinaus"
+    image: skyline-geschaeftsviertel
+  - type: text
+    tone: tint
+    title: "Warum Struktur allein nicht genügt"
+    body: "Ein Übergang, der nur horizontal geklärt ist, bleibt unvollständig: Die Fakten stimmen, doch der Mensch ist noch nicht angekommen. Deshalb verbindet das Pure Blue Prinzip die Horizontale immer mit der [vertikalen Ebene der Tiefe](/einblicke/vertikale-ebene)."
+    button: { label: "Weiter: Die Vertikale als Tiefe", href: /einblicke/vertikale-ebene }

@@ -1,0 +1,104 @@
+path: /executives
+order: 2
+group: Kern
+nav: Für Executives
+title: "Executive Transition: Begleitung für Führungskräfte | Pure Blue"
+description: "Vom Müssen zum Sein: Pure Blue begleitet Vorstände, Geschäftsführer und Unternehmer beim Übergang aus der Rolle in den Ruhestand oder eine neue Wirksamkeit."
+summary: "Angebot für Executives: individuelle Begleitung beim Ausscheiden aus der Top-Position – geordneter Abschluss, Identitätsarbeit, Gestaltung der neuen Lebensphase."
+image: executive-am-meer
+jsonld:
+  - "@type": Service
+    "@id": "{{url}}#service"
+    name: "Executive Transition – persönliche Begleitung für Führungskräfte"
+    serviceType: "Executive Transition Coaching"
+    description: "Individuelle Begleitung von Vorständen, Geschäftsführern und Unternehmern beim Übergang aus der Verantwortung in den Ruhestand oder eine neue, selbstbestimmte Wirksamkeit – in drei Modulen: Clearance & Appreciation, Deep Discovery, New Horizons."
+    provider: { "@id": "{{site}}/#organization" }
+    areaServed: ["DE", "AT", "CH"]
+    audience: { "@type": "BusinessAudience", audienceType: "Vorstände, Geschäftsführer, Unternehmer und Top-Führungskräfte" }
+    url: "{{url}}"
+blocks:
+  - type: hero
+    image: executive-am-meer
+    size: medium
+    eyebrow: Executive Transitions
+    title: "Start your Journey – Ihr Weg vom Müssen zum Sein"
+    lead: "Was kommt, wenn die letzte große Entscheidung gefallen ist? Viele nennen es Ruhestand. Wir nennen es die Zeit der Freiheit – und womöglich den besten Abschnitt Ihres Lebens."
+    button: { label: "Vertrauliches Gespräch", href: /kontakt }
+
+  - type: text
+    title: "Wer bin ich, wenn ich keine Rolle mehr spiele?"
+    body: |
+      Jahrzehntelang war Ihr Leben definiert durch Funktion, Taktung und die Erwartungen eines Systems. Sie haben geliefert, gesteuert und gestaltet. Doch am Gipfel der Karriere stellt sich oft eine neue, leisere Frage.
+
+      **Pure Blue ist der Raum, in dem wir die Masken der Funktion ablegen.** Es geht nicht darum, Ihr altes Berufsleben in neue Formen zu pressen oder den Kalender künstlich wieder zu füllen. Es geht darum, die Stille auszuhalten, Ihre tiefsten Sehnsüchte wieder hörbar zu machen und ihnen eine reale Gestalt zu geben.
+
+      Wir begleiten Sie durch das Niemandsland zwischen alter Macht und neuer Souveränität – damit aus dem Ende des Müssens ein kraftvoller Anfang des Seins wird.
+    image: vogel-im-weiten-himmel
+
+  - type: text
+    tone: tint
+    eyebrow: Souveränität & Transformation
+    title: "Die Begleitung für Ihren persönlichen Übergang"
+    body: |
+      Sie haben Jahrzehnte damit verbracht, zu funktionieren, zu entscheiden und Verantwortung zu tragen. Der Abschied von der Brücke ist keine bloße Vertragsbeendigung – er ist eine Zäsur Ihrer Identität.
+
+      In der **„Second Peak“-Architektur** von Pure Blue arbeiten wir nicht nur horizontal an Ihren nächsten Schritten, sondern vertikal an Ihrer Tiefe. Wir klären die Vergangenheit, um Raum für eine Zukunft zu schaffen, die nicht mehr aus dem Müssen gespeist wird, sondern aus Ihrer Essenz.
+    list:
+      - "Für Vorstände, Geschäftsführerinnen, Unternehmer und Top-Führungskräfte"
+      - "Vor, während oder nach dem Ausscheiden – auch bei unfreiwilligem Abschied"
+      - "Individuell, vertraulich, in Präsenz und in der Natur"
+      - "Ein fester Begleiter plus Experten für Recht, Finanzen und Gesundheit"
+
+  - type: steps
+    eyebrow: Der Pure Blue Pfad
+    title: "Bewährte Strukturen – auf Sie angepasst"
+    intro: "Jeder Mensch ist so individuell wie die Umstände seines Abschieds aus dem Arbeitsleben. Deshalb ist jede Begleitung ein eigener Prozess. Grundsätzlich durchschreiten wir auf Ihrem Weg vom Müssen zum Sein drei Bereiche."
+    items:
+      - kicker: Die Kunst des sauberen Abschlusses
+        title: Clearance & Appreciation
+        body: "Bevor Neues entstehen kann, muss das Alte gewürdigt und geordnet werden – der „saubere Tisch“, den Sie brauchen, um innerlich frei zu werden."
+        list:
+          - "**Die Entflechtung:** Wir lösen Ihre Identität methodisch von der Institution. Wer sind Sie ohne die Visitenkarte?"
+          - "**Die Würdigung:** Wir blicken auf Ihr Lebenswerk – nicht als Bilanz, sondern als Fundament."
+          - "**Die Bereinigung:** Wir klären strategische, emotionale und mentale Altlasten, damit die Kämpfe der Vergangenheit nicht Ihre Zukunft besetzen."
+          - "**Das Ergebnis:** Sie gehen als freier Mensch – ohne Reue und mit erhobenem Haupt."
+        href: /pfad/clearance-appreciation
+      - kicker: Die Begegnung mit dem Kern
+        title: Deep Discovery
+        body: "Das archaische Herzstück unserer Arbeit. Wenn der Lärm der Business-Welt verstummt, wird die Stimme Ihres wahren Selbst hörbar."
+        list:
+          - "**Die radikale Stille:** 72 Stunden in unberührter Natur. Keine Masken, keine Rollen, kein Protokoll."
+          - "**Die vertikale Arbeit:** Was treibt Sie wirklich an, wenn Prestige und Macht als Motoren wegfallen?"
+          - "**Die Essenz:** Wir finden die Quelle Ihrer Energie, die unabhängig von äußeren Strukturen fließt."
+          - "**Das Ergebnis:** Ein unerschütterliches Bewusstsein Ihrer Identität – Ihr Kompass für den „Second Peak“."
+        href: /pfad/deep-discovery
+      - kicker: Das Design Ihrer neuen Wirksamkeit
+        title: New Horizons
+        body: "Souveränität bedeutet, das nächste Kapitel nicht dem Zufall zu überlassen. Wir übersetzen Ihre Essenz in eine neue Form der Präsenz."
+        list:
+          - "**Die strategische Vision:** Beirat, Philanthropie, Mentoring oder ein völlig neuer Weg – wir geben der Vision Struktur."
+          - "**Die Lebensarchitektur:** Ein belastbares Gerüst für Ihre Zeit, Ihre Energie und Ihre Beziehungen."
+          - "**Das Vermächtnis:** Wie wollen Sie der Welt begegnen, wenn Sie nichts mehr beweisen müssen, aber alles geben können?"
+          - "**Das Ergebnis:** Ein konkretes, tragfähiges Drehbuch für Ihre souveränste Lebensphase."
+        href: /pfad/new-horizons
+
+  - type: quote
+    text: "Sie starten nicht in den Ruhestand, sondern in Ihre souveränste Lebensphase."
+    author: Pure Blue
+
+  - type: faq
+    title: Häufige Fragen von Executives
+    items:
+      - q: "Ab wann ist eine Begleitung sinnvoll?"
+        a: "Idealerweise ein bis zwei Jahre vor dem geplanten Ausscheiden – dann lassen sich Abschluss, Übergabe und neue Lebensphase in Ruhe gestalten. Ebenso begleiten wir Executives, die kurzfristig, unfreiwillig oder bereits ausgeschieden sind und Orientierung suchen."
+      - q: "Wie lange dauert der Pure Blue Pfad?"
+        a: "Das hängt von Ihrer Situation ab. Typisch sind mehrere Monate mit Gesprächen, einer intensiven Auszeit in der Natur und einer Phase der Umsetzung. Umfang und Takt legen wir gemeinsam im Erstgespräch fest."
+      - q: "Muss ich für die Auszeit in der Natur Outdoor-Erfahrung haben?"
+        a: "Nein. Die 72-Stunden-Auszeit wird sorgfältig vorbereitet und sicher begleitet. Entscheidend ist die Bereitschaft, sich auf Stille und Reduktion einzulassen – nicht körperliche Höchstleistung."
+      - q: "Werden auch rechtliche und finanzielle Fragen geklärt?"
+        a: "Ja. Auf der horizontalen Ebene unterstützen uns bei Bedarf Prof. Dr. Ulrich Michel (Recht, Mediation) und Matthias Krapp (Vermögensstrategie). So entsteht eine Begleitung aus einer Hand."
+
+  - type: cta
+    title: "Ihr nächster Schritt"
+    body: "Ein Prozess dieser Tiefe lässt sich nicht in Broschüren fassen. Er beginnt mit Resonanz und Vertrauen."
+    button: { label: "Den Dialog starten", href: /kontakt }

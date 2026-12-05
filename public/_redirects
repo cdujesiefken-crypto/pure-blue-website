@@ -1,0 +1,14 @@
+# 301-Weiterleitungen alter Wix-URLs auf die neue Struktur
+/book-online /kontakt 301
+/branchenkategorien/handel /pfad/clearance-appreciation 301
+/branchenkategorien/sicherheit /pfad/deep-discovery 301
+/branchenkategorien/ernährung /pfad/new-horizons 301
+/branchenkategorien/ern%C3%A4hrung /pfad/new-horizons 301
+/branchenkategorien /pfad 301
+/einblicke /blog 301
+/home / 301
+/index.html / 301
+/ueber-uns /%C3%BCber-uns 301
+/uber-uns /%C3%BCber-uns 301
+/blog/categories/* /blog 301
+/blog/page/* /blog 301

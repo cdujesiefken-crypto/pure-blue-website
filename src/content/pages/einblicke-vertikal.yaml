@@ -1,0 +1,29 @@
+path: /einblicke/vertikale-ebene
+order: 36
+group: Einblicke
+nav: "Die Vertikale als Tiefe"
+breadcrumb: [{ name: "Einblicke", path: /blog }]
+title: "Die vertikale Ebene: Tiefe im Übergang | Pure Blue"
+description: "Das Pure Blue Prinzip, Teil 2: Identität, Sinn und Körper – wie somatische Expertise und eine 72-Stunden-Auszeit in der Natur Spannungen jenseits der Sprache lösen."
+summary: "Die vertikale Ebene des Pure Blue Prinzips: Identität jenseits des Titels, somatische Arbeit, 72-Stunden-Retreat in der Natur."
+image: bergsee-spiegelung
+h1: "Die Vertikale als Tiefe"
+blocks:
+  - type: text
+    eyebrow: "Das Pure Blue Prinzip · Teil 2"
+    title: "Wir scheuen uns nicht vor dem, was unter der Oberfläche liegt."
+    body: |
+      Durch die Einbindung somatischer Expertise und die archaische Erfahrung des 72-Stunden-Retreats lösen wir Spannungen dort, wo Sprache nicht hinkommt.
+
+      Die vertikale Ebene ist **die Tiefe des Seins**: Ihre Identität jenseits des Titels, Ihre wahre Bestimmung und die psychologische Kraft für den neuen Lebensabschnitt. Wir sorgen dafür, dass die Seele Schritt hält – und Sie mit sich selbst in Verbindung bleiben.
+    list:
+      - "**Identität:** Wer sind Sie ohne Rolle, Titel und Taktung?"
+      - "**Körper:** Was im Gewebe gespeichert ist, darf sich lösen – begleitet von Körpertherapeutin Julia Hayden"
+      - "**Natur:** 72 Stunden radikale Stille als Spiegel und Kraftquelle"
+      - "**Sinn:** Was trägt Sie, wenn Prestige und Macht als Antrieb wegfallen?"
+    image: bergsee-spiegelung
+  - type: text
+    tone: tint
+    title: "Tiefe braucht Struktur"
+    body: "Die vertikale Arbeit entfaltet ihre Wirkung, wenn die Fakten geordnet sind. Deshalb integriert Pure Blue sie in einen Prozess mit der [horizontalen Ebene der Struktur](/einblicke/horizontale-ebene) – den [Pure Blue Pfad](/pfad)."
+    button: { label: "Zum Modul Deep Discovery", href: /pfad/deep-discovery }

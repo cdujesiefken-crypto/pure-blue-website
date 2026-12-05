@@ -1,0 +1,84 @@
+path: /post/strategische-beratung-für-erfolgreiche-offboarding-prozesse
+order: 31
+group: Einblicke
+nav: "Executive Offboarding strategisch gestalten"
+breadcrumb: [{ name: "Einblicke", path: /blog }]
+title: "Executive Offboarding strategisch gestalten | Pure Blue"
+description: "Wie Unternehmen das Offboarding von Top-Führungskräften strategisch gestalten: Phasen, Risiken, Wissenstransfer, Kommunikation und die menschliche Dimension."
+summary: "Fachartikel: Phasen eines strategischen Executive Offboardings – Planung, Würdigung, Übergabe, Kommunikation, Post-Mandats-Perspektive."
+image: leeres-buero-offboarding
+published: "2026-01-14"
+updated: "2026-12-05"
+h1: "Strategische Beratung für erfolgreiche Offboarding-Prozesse auf C-Level"
+jsonld:
+  - "@type": BlogPosting
+    "@id": "{{url}}#article"
+    headline: "Strategische Beratung für erfolgreiche Offboarding-Prozesse auf C-Level"
+    datePublished: "2026-01-14"
+    dateModified: "2026-12-05"
+    author: { "@id": "{{site}}/#carsten-dujesiefken" }
+    publisher: { "@id": "{{site}}/#organization" }
+    mainEntityOfPage: { "@id": "{{url}}#webpage" }
+    inLanguage: de
+    about: ["Executive Offboarding", "Corporate Offboarding", "Trennungskultur"]
+blocks:
+  - type: prose
+    body: |
+      **Kurz gesagt:** Offboarding auf C-Level ist kein Verwaltungsakt, sondern ein Führungsmoment. Ein strategisch gestalteter Abschied schützt Reputation und Kultur, sichert Wissen und Netzwerke – und ermöglicht der ausscheidenden Führungskraft einen Übergang in Würde. Entscheidend ist, die **horizontale Ebene** (Fakten, Recht, Übergabe) und die **vertikale Ebene** (Identität, Emotion, Sinn) gemeinsam zu gestalten.
+
+      ## Warum Offboarding an der Spitze anders ist
+
+      Beim Ausscheiden einer Mitarbeiterin genügen oft Checkliste, Austrittsgespräch und Rückgabe der Geräte. Bei Vorständen, Geschäftsführern und Top-Führungskräften greift das zu kurz. Hier steht mehr auf dem Spiel:
+
+      - **Reputation:** Wie ein Unternehmen mit seinen Spitzenkräften umgeht, wird intern und extern genau beobachtet.
+      - **Stabilität:** Ein konfliktreicher Abschied verunsichert Teams, Kunden und Investoren.
+      - **Wissen & Beziehungen:** Jahrzehntelang aufgebaute Netzwerke und implizites Wissen verlassen das Haus.
+      - **Identität:** Für die Führungskraft endet nicht nur ein Vertrag, sondern oft ein zentraler Teil ihrer Identität.
+
+      ## Die fünf Phasen eines strategischen Executive Offboardings
+
+      ### 1. Frühzeitige Planung
+      Gute Übergänge beginnen zwölf bis vierundzwanzig Monate vor dem Ausscheiden. Aufsichtsrat, Gesellschafter und HR klären gemeinsam mit der Führungskraft Zeitplan, Nachfolge, Rollen in der Übergangsphase und die Grundzüge der Kommunikation.
+
+      ### 2. Geordneter, würdigender Abschluss
+      Vertragliche Fragen, Mandate und Verantwortlichkeiten werden sauber geklärt – idealerweise einvernehmlich. Ebenso wichtig ist die **Würdigung des Geleisteten**. Sie ist kein Nice-to-have, sondern das wirksamste Mittel gegen Kränkung, Widerstand und Eskalation.
+
+      ### 3. Wissens- und Beziehungstransfer
+      Neben Dokumentation und Übergabegesprächen geht es auf C-Level vor allem um die bewusste Übergabe von Beziehungen: zu Schlüsselkunden, Partnern, Behörden und dem eigenen Team.
+
+      ### 4. Klare Kommunikation
+      Ein abgestimmtes Narrativ – nach innen und außen – verhindert Gerüchte. Die ausscheidende Führungskraft sollte es mittragen können. Das gelingt nur, wenn sie sich gesehen fühlt.
+
+      ### 5. Perspektive für die Zeit danach
+      Eine Führungskraft im „Vakuum“ ist ein Risiko – für sich selbst und für das Unternehmen. Eine Post-Mandats-Perspektive (etwa Beirat, Mentoring, Philanthropie oder ein eigenes Projekt) stabilisiert und macht ehemalige Executives zu Botschaftern des Hauses.
+
+      ## Die unterschätzte Dimension: der Mensch hinter der Funktion
+
+      Viele Offboarding-Prozesse scheitern nicht an Paragrafen, sondern an Emotionen. Wer jahrzehntelang über Funktion, Taktung und Verantwortung definiert war, erlebt den Abschied als Zäsur. Ohne Raum für diese Erfahrung entstehen Widerstände, Rechtsstreitigkeiten oder öffentliches Nachtreten.
+
+      Deshalb verbindet der [Pure Blue Pfad](/pfad) die prozessuale Klärung mit Identitätsarbeit: vom [geordneten Abschied](/pfad/clearance-appreciation) über die [Begegnung mit dem eigenen Kern](/pfad/deep-discovery) bis zur [Architektur der Zukunft](/pfad/new-horizons).
+
+      ## Checkliste für Aufsichtsrat und HR
+
+      - Zeitplan und Nachfolge frühzeitig und vertraulich klären
+      - Einvernehmliche Lösung anstreben – bei Bedarf mit Mediation
+      - Würdigung des Lebenswerks bewusst gestalten
+      - Wissens- und Beziehungsübergabe planen
+      - Kommunikation gemeinsam mit der Führungskraft abstimmen
+      - Persönliche Begleitung für die Übergangsphase anbieten
+      - Post-Mandats-Perspektive mitdenken
+
+      ## Fazit
+
+      Ein strategisch gestaltetes Executive Offboarding ist eine Investition in Reputation, Kultur und Stabilität. Es gelingt, wenn Struktur und Menschlichkeit zusammenkommen. Mehr dazu, wie wir Unternehmen dabei begleiten, lesen Sie unter [Corporate Offboarding](/unternehmen).
+  - type: faq
+    tone: tint
+    title: Häufige Fragen zum Executive Offboarding
+    items:
+      - q: "Wann sollte das Offboarding einer Top-Führungskraft beginnen?"
+        a: "Idealerweise zwölf bis vierundzwanzig Monate vor dem Ausscheiden. So bleibt Zeit für Nachfolge, Übergabe von Wissen und Beziehungen sowie für die persönliche Vorbereitung der Führungskraft."
+      - q: "Was gehört zu einem guten Offboarding auf C-Level?"
+        a: "Frühzeitige Planung, ein geordneter und würdigender Abschluss, Wissens- und Beziehungstransfer, abgestimmte Kommunikation und eine Perspektive für die Zeit nach dem Mandat."
+  - type: cta
+    title: "Offboarding in Ihrem Haus souverän gestalten?"
+    button: { label: "Vertrauliches Gespräch", href: /kontakt }

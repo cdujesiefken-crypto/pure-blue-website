@@ -1,0 +1,41 @@
+path: /kontakt
+order: 21
+group: Unternehmen
+nav: Kontakt
+title: "Kontakt – vertrauliches Erstgespräch | Pure Blue"
+description: "Vertrauliches Erstgespräch zu Executive Transition oder Corporate Offboarding: Pure Blue GmbH, Jesteburg bei Hamburg. Per E-Mail, Telefon oder Formular."
+summary: "Kontaktdaten und Anfrageformular: cd@pure-blue.de, +49 4183 7735381, Roybergschneise 18, 21266 Jesteburg."
+image: bruecke-zwischen-hochhaeusern
+pageType: ContactPage
+blocks:
+  - type: hero
+    image: bruecke-zwischen-hochhaeusern
+    size: medium
+    eyebrow: Kontakt
+    title: "Der Beginn des Dialogs"
+    lead: "Ein komplexer Übergang beginnt mit Resonanz und gegenseitigem Vertrauen. Ob persönliche Weichenstellung oder institutionelle Notwendigkeit – das erste Gespräch dient der Klärung des gemeinsamen Rahmens."
+
+  - type: contact
+    eyebrow: Der direkte Weg
+    title: "Schreiben Sie uns – vertraulich"
+    intro: |
+      Für eine erste Einordnung Ihres Anliegens oder einen vertraulichen Termin erreichen Sie uns am besten per E-Mail oder Telefon – oder über dieses Formular. **Wir wahren bei jeder Form der Kontaktaufnahme die absolute Vertraulichkeit Ihrer Identität und Ihrer Situation.**
+    aside: |
+      **Pure Blue GmbH**
+      Roybergschneise 18
+      21266 Jesteburg (bei Hamburg)
+
+      Telefon: [+49 (0) 4183 7735381](tel:+4941837735381)
+      E-Mail: [cd@pure-blue.de](mailto:cd@pure-blue.de)
+      [LinkedIn: Carsten Dujesiefken](https://www.linkedin.com/in/carsten-dujesiefken-57382964/)
+
+  - type: faq
+    tone: tint
+    title: Gut zu wissen vor dem ersten Gespräch
+    items:
+      - q: "Was passiert im Erstgespräch?"
+        a: "Wir hören zu, ordnen Ihre Situation ein und klären, ob und wie wir Sie begleiten können. Das Gespräch ist vertraulich und unverbindlich – telefonisch, per Video oder persönlich."
+      - q: "Wie schnell melden Sie sich?"
+        a: "In der Regel innerhalb von ein bis zwei Werktagen – persönlich und diskret."
+      - q: "Kann ich anonym anfragen?"
+        a: "Ja. Für eine erste Einordnung genügt eine allgemeine Beschreibung Ihres Anliegens. Namen und Details können Sie später nennen."

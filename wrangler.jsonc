@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pure-blue",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  // Eigene Domains: Apex wird vom Worker per 301 auf CANONICAL_HOST umgeleitet
+  "routes": [
+    { "pattern": "www.pure-blue.de", "custom_domain": true },
+    { "pattern": "pure-blue.de", "custom_domain": true }
+  ],
+  "vars": {
+    "SITE_NAME": "Pure Blue",
+    "CANONICAL_HOST": "www.pure-blue.de",
+    "MAIL_TO": "cd@pure-blue.de",
+    "MAIL_FROM": "website@pure-blue.de",
+    "CONTACT_PATH": "/kontakt",
+    "THANKS_PATH": "/kontakt?gesendet=1",
+    "MSG_OK": "Vielen Dank. Ihre Nachricht ist bei uns angekommen – wir melden uns vertraulich und zeitnah bei Ihnen.",
+    "MSG_INVALID": "Bitte prüfen Sie Ihre Angaben (Name, gültige E-Mail, Nachricht und Einwilligung).",
+    "MSG_FAIL": "Der Versand hat leider nicht geklappt. Bitte schreiben Sie uns direkt an cd@pure-blue.de."
+  },
+  // Variante A: Cloudflare Email Routing (Domain muss Email Routing aktiv haben, MAIL_TO als Ziel verifiziert)
+  "send_email": [{ "name": "MAIL", "destination_address": "cd@pure-blue.de" }],
+  "observability": { "enabled": true }
+}

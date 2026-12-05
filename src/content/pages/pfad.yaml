@@ -1,0 +1,53 @@
+path: /pfad
+order: 4
+group: Pfad
+nav: Der Pure Blue Pfad
+title: "Der Pure Blue Pfad – drei Module für den Übergang | Pure Blue"
+description: "Clearance & Appreciation, Deep Discovery, New Horizons: der Pure Blue Pfad führt Führungskräfte vom geordneten Abschied zur neuen, selbstbestimmten Wirksamkeit."
+summary: "Übersicht der Methode: drei Module von Abschluss über Identitätsarbeit bis Lebensarchitektur."
+image: bergsee-spiegelung
+blocks:
+  - type: hero
+    image: bergsee-spiegelung
+    size: medium
+    eyebrow: Methode
+    title: "Der Pure Blue Pfad"
+    lead: "Vom Müssen zum Sein in drei Modulen: Erst wird das Alte geordnet und gewürdigt, dann der eigene Kern freigelegt, schließlich die Architektur der Zukunft entworfen. Jedes Modul wird individuell auf Sie und Ihre Situation abgestimmt."
+
+  - type: steps
+    items:
+      - kicker: Modul 1 · Der geordnete Abschied
+        title: Clearance & Appreciation
+        body: "Bevor das Neue werden kann, braucht das Alte einen würdigen Abschluss. Wir moderieren die horizontale Klärung Ihres Ausscheidens und die vertikale Würdigung des Geleisteten – damit Sie in Frieden und Freiheit gehen."
+        href: /pfad/clearance-appreciation
+        linkLabel: Modul 1 im Detail
+      - kicker: Modul 2 · Die Begegnung mit dem Kern
+        title: Deep Discovery
+        body: "In der Stille jenseits der Funktion wartet Ihre Essenz. In der Resonanz mit der Natur – bis hin zu 72 Stunden radikaler Stille – und im ehrlichen Dialog finden wir das Fundament für Ihre „Second Prime“."
+        href: /pfad/deep-discovery
+        linkLabel: Modul 2 im Detail
+      - kicker: Modul 3 · Die Architektur der Zukunft
+        title: New Horizons
+        body: "Aus wiedergewonnener Autonomie wächst neue Wirksamkeit. Gemeinsam entwerfen wir die Roadmap für Ihren neuen Weg – in Horizonte, die nicht mehr durch das Müssen definiert sind, sondern durch die Kraft Ihres Seins."
+        href: /pfad/new-horizons
+        linkLabel: Modul 3 im Detail
+
+  - type: cards
+    tone: dark
+    eyebrow: Das Pure Blue Prinzip
+    title: "Zwei Ebenen, ein kohärenter Prozess"
+    columns: 2
+    items:
+      - kicker: Horizontal
+        title: "Die Horizontale als Struktur"
+        body: "Wir beherrschen die Business-Logik: Finanzen, Recht, strategische Legacy und operativer Exit – mit der Präzision, die Sie aus dem Boardroom gewohnt sind."
+        href: /einblicke/horizontale-ebene
+      - kicker: Vertikal
+        title: "Die Vertikale als Tiefe"
+        body: "Wir scheuen nicht, was unter der Oberfläche liegt: Identität, Sinn und Körper – mit somatischer Expertise und der archaischen Erfahrung der Natur."
+        href: /einblicke/vertikale-ebene
+
+  - type: cta
+    title: "Welcher Weg passt zu Ihnen?"
+    body: "Im Erstgespräch klären wir, wo Sie stehen und wie Ihr persönlicher Pfad aussehen kann."
+    button: { label: "Vertrauliches Erstgespräch", href: /kontakt }

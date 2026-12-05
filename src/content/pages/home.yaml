@@ -1,0 +1,111 @@
+path: /
+order: 1
+group: Kern
+nav: Startseite
+title: "Executive Transitions & Corporate Offboarding | Pure Blue"
+description: "Pure Blue begleitet Executives und Unternehmen bei Executive Transitions und Corporate Offboarding – diskret, strukturiert, mit Tiefe. Aus Jesteburg bei Hamburg."
+summary: "Überblick: Begleitung von Top-Führungskräften beim Übergang aus der Verantwortung und von Unternehmen beim Offboarding auf C-Level."
+image: fuehrungskraft-am-fenster-skyline
+priority: 1
+blocks:
+  - type: hero
+    image: fuehrungskraft-am-fenster-skyline
+    eyebrow: Executive Transitions & Corporate Offboarding
+    title: "Eine Partnerschaft für den Übergang aus der Verantwortung"
+    lead: "Wir begleiten Vorstände, Geschäftsführer und Unternehmer auf dem Weg von der Funktion in eine sinnerfüllte, selbstbestimmte Wirksamkeit – und Unternehmen dabei, diesen Moment mit Würde und Souveränität zu gestalten."
+    button: { label: "Vertrauliches Erstgespräch", href: /kontakt }
+    button2: { label: "Der Pure Blue Pfad", href: /pfad }
+
+  - type: text
+    eyebrow: Worum es geht
+    title: "Wenn das Müssen endet, beginnt das Sein."
+    body: |
+      Der Abschied von der Spitze ist mehr als eine Vertragsbeendigung. Für die Führungskraft ist er eine Zäsur der Identität, für das Unternehmen ein sensibler Moment für Stabilität, Kultur und Reputation.
+
+      **Pure Blue** ist eine Boutique-Begleitung genau für diesen Übergang. Wir verbinden die nüchterne Klärung von Fakten – Ausstieg, Recht, Finanzen, Übergabe – mit der Arbeit an dem, was bleibt, wenn der Titel geht: Identität, Sinn und neue Wirksamkeit.
+    image: executive-am-meer
+
+  - type: cards
+    tone: tint
+    eyebrow: Zwei Perspektiven, ein Prozess
+    title: "Für wen wir arbeiten"
+    columns: 2
+    items:
+      - kicker: Für Executives
+        title: "Leben jenseits der Rolle – Ihre neue Freiheit"
+        body: "Sie verlassen die Brücke. Wir gestalten mit Ihnen den Übergang von der Funktion zur selbstbestimmten Wirksamkeit – damit Ihre Erfahrung bleibt und wirklich Neues entstehen kann."
+        image: executive-am-meer
+        href: /executives
+        linkLabel: Begleitung für Executives
+      - kicker: Für Unternehmen
+        title: "Souveränität im Moment der Nachfolge"
+        body: "Der Abschied einer Führungskraft ist ein entscheidender Moment für Identität und Werte Ihres Hauses. Wir moderieren den Übergang als Prozess institutioneller Stabilität – und schützen das Ansehen aller Beteiligten."
+        image: glasfassade-abendhimmel
+        href: /unternehmen
+        linkLabel: Corporate Offboarding
+  - type: steps
+    eyebrow: Methode
+    title: "Der Pure Blue Pfad"
+    intro: "Jeder Abschied ist so individuell wie der Mensch dahinter. Bewährt hat sich ein Weg in drei Modulen – vom geordneten Abschluss über die Begegnung mit dem eigenen Kern bis zur Architektur der Zukunft."
+    items:
+      - kicker: Der geordnete Abschied
+        title: Clearance & Appreciation
+        body: "Bevor Neues entstehen kann, braucht das Alte einen würdigen Abschluss. Wir moderieren die sachliche Klärung Ihres Ausscheidens – unaufgeregt und mit sicherem Blick für die Struktur – und begleiten die Würdigung des Geleisteten, damit Sie in Frieden und Freiheit gehen."
+        href: /pfad/clearance-appreciation
+      - kicker: Die Begegnung mit dem Kern
+        title: Deep Discovery
+        body: "In der Stille jenseits der Funktion wartet Ihre Essenz. Wenn der Lärm des Alltags verstummt – etwa in einer 72-stündigen Auszeit in der Natur –, begleiten wir Sie als Mentoren in die Tiefe Ihrer Identität. Hier geht es nicht um Optimierung, sondern um Freilegung."
+        href: /pfad/deep-discovery
+      - kicker: Die Architektur der Zukunft
+        title: New Horizons
+        body: "Aus wiedergewonnener Autonomie wächst neue Wirksamkeit. Gemeinsam entwerfen wir die Roadmap für Ihren nächsten Lebensabschnitt – ob Beirat, Philanthropie, Mentoring oder ein völlig neuer Weg – jenseits von Sachzwängen und fremden Erwartungen."
+        href: /pfad/new-horizons
+
+  - type: cards
+    tone: dark
+    eyebrow: Das Pure Blue Prinzip
+    title: "Mehr als ein Übergang. Eine Neudefinition."
+    intro: "Ein exzellenter Übergang ist die Summe aus der Moderation notwendiger Prozesse und der Begleitung tiefer persönlicher Wandlung. Pure Blue integriert beide Ebenen in einem kohärenten Prozess."
+    columns: 2
+    items:
+      - kicker: Die horizontale Ebene
+        title: Der sichtbare Prozess
+        body: "Persönliche Ausstiegsszenarien, mögliche juristische Hürden, die finanzielle Sicherheit und eine würdevolle, geordnete Übergabe. Wir sorgen dafür, dass die Fakten stimmen und Ihr System handlungsfähig bleibt."
+        href: /einblicke/horizontale-ebene
+      - kicker: Die vertikale Ebene
+        title: Die Tiefe des Seins
+        body: "Ihre Identität jenseits des Titels, Ihre wahre Bestimmung und die psychologische Kraft für den neuen Lebensabschnitt. Wir sorgen dafür, dass die Seele Schritt hält – und Sie mit sich selbst in Verbindung bleiben."
+        href: /einblicke/vertikale-ebene
+
+  - type: text
+    eyebrow: Das Boutique-Versprechen
+    title: "Erfahrung auf Augenhöhe, Expertise in der Tiefe"
+    image: carsten-dujesiefken-berater
+    imageSide: left
+    body: |
+      Ein wirksamer Übergang braucht eine Instanz, die Struktur und Tiefe synchronisiert. In der direkten Zusammenarbeit mit **Carsten Dujesiefken** – Diplom-Kaufmann, Unternehmer, ehemaliger Vorstand und Aufsichtsrat – entsteht eine Begleitung aus einer Hand, die weit über einzelne Fachdisziplinen hinausgeht.
+
+      Bei Bedarf ergänzen handverlesene Expertinnen und Experten aus **Coaching, Mediation, Strategie, Recht, Finanzen und Gesundheit** den Prozess. Wir wahren die Integrität der Institution und schützen zugleich den Raum für die persönliche Entwicklung.
+
+      Das Ziel: ein Abschluss ohne Restschuld und eine Wandlung, die in eine neue, selbstbestimmte Wirksamkeit führt.
+    button: { label: "Über uns & das Netzwerk", href: /über-uns }
+
+  - type: faq
+    tone: tint
+    title: Häufige Fragen zu Executive Transitions
+    items:
+      - q: "Was ist eine Executive Transition?"
+        a: "Eine Executive Transition ist der Übergang einer Top-Führungskraft – etwa Vorstand, Geschäftsführerin oder Unternehmer – aus ihrer Funktion in eine neue Lebens- oder Berufsphase, zum Beispiel in den Ruhestand, in Beiratsmandate oder in ein unternehmerisches Engagement. Pure Blue begleitet diesen Übergang sowohl strukturell (Ausstieg, Recht, Finanzen, Übergabe) als auch persönlich (Identität, Sinn, neue Wirksamkeit)."
+      - q: "Was unterscheidet Pure Blue von klassischem Outplacement?"
+        a: "Klassisches Outplacement zielt meist auf die nächste Position. Pure Blue begleitet Menschen, für die es nicht um den nächsten Job geht, sondern um den nächsten Lebensabschnitt. Wir verbinden die geordnete Klärung des Ausscheidens mit tiefer Identitätsarbeit – unter anderem in der Natur – und mit dem Design einer neuen, selbstbestimmten Wirksamkeit."
+      - q: "Wer beauftragt Pure Blue – die Führungskraft oder das Unternehmen?"
+        a: "Beides ist möglich. Executives kommen direkt zu uns, wenn sie ihren Übergang bewusst gestalten wollen. Unternehmen, Aufsichtsräte und HR-Verantwortliche beauftragen uns, um das Offboarding einer Top-Führungskraft wertschätzend, rechtssicher und reputationsschonend zu begleiten."
+      - q: "Wo findet die Begleitung statt?"
+        a: "In einem geschützten, exklusiven Rahmen: in unseren Räumen in Jesteburg bei Hamburg, an einem Ort Ihrer Wahl und sehr gerne in der Natur – an einem See, im Wald oder in den Bergen. Wir arbeiten im gesamten deutschsprachigen Raum."
+      - q: "Wie vertraulich ist die Zusammenarbeit?"
+        a: "Diskretion ist das Fundament unserer Arbeit. Identität und Situation unserer Klientinnen und Klienten behandeln wir in jeder Phase – auch schon bei der ersten Kontaktaufnahme – absolut vertraulich."
+
+  - type: cta
+    title: "Ihr nächster Schritt beginnt mit einem Gespräch"
+    body: "Ein Prozess dieser Tiefe lässt sich nicht in Broschüren fassen. Er beginnt mit Resonanz und Vertrauen – in einem ersten, vertraulichen Gespräch."
+    button: { label: "Den Dialog starten", href: /kontakt }

@@ -1,0 +1,111 @@
+{
+  "name": "Pure Blue",
+  "url": "https://www.pure-blue.de",
+  "lang": "de",
+  "locale": "de_DE",
+  "updated": "2026-12-05",
+  "description": "Pure Blue begleitet Executives und Unternehmen bei Executive Transitions und Corporate Offboarding – diskret, strukturiert und mit Tiefe.",
+  "defaultImage": "fuehrungskraft-am-fenster-skyline",
+  "notFound": "Diese Seite gibt es nicht (mehr). Vielleicht finden Sie über die Startseite, was Sie suchen – oder Sie schreiben uns direkt.",
+  "brand": {
+    "name": "Pure Blue",
+    "tagline": "Beyond Boardrooms",
+    "mark": "<svg viewBox='0 0 40 40' aria-hidden='true'><circle cx='20' cy='20' r='19' fill='none' stroke='currentColor' stroke-width='1.2'/><path d='M7 23c4-3 8-3 13 0s9 3 13 0' fill='none' stroke='#3d7ea6' stroke-width='2' stroke-linecap='round'/><path d='M9 28c3.5-2 7.5-2 11 0s7.5 2 11 0' fill='none' stroke='#3d7ea6' stroke-width='1.2' stroke-linecap='round' opacity='.6'/></svg>"
+  },
+  "theme": {
+    "bg": "#f7f6f2",
+    "fg": "#2b3540",
+    "heading": "#0e2235",
+    "muted": "#5f6b77",
+    "primary": "#123a5c",
+    "primary-hover": "#0b2c47",
+    "accent": "#3d7ea6",
+    "link": "#1d5a85",
+    "surface": "#ebf0f3",
+    "card": "#ffffff",
+    "line": "#dde3e7",
+    "dark": "#0b1b29",
+    "on-dark": "#c4d0db",
+    "accent-on-dark": "#8ec3e0",
+    "font-head": "'Cormorant Garamond', Georgia, 'Times New Roman', serif",
+    "font-body": "'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "head-weight": "500",
+    "radius": "2px",
+    "max": "1200px",
+    "hero-overlay": "linear-gradient(180deg, rgba(8,22,36,.25) 0%, rgba(8,22,36,.35) 45%, rgba(8,22,36,.82) 100%)"
+  },
+  "org": {
+    "type": ["ProfessionalService", "Organization"],
+    "name": "Pure Blue",
+    "legalName": "Pure Blue GmbH",
+    "description": "Boutique-Beratung für Executive Transitions und Corporate Offboarding: Pure Blue begleitet Vorstände, Geschäftsführer und Top-Führungskräfte beim Übergang aus der Verantwortung in eine neue, selbstbestimmte Lebensphase – und Unternehmen bei einer würdigen, reputationssicheren Trennungskultur auf C-Level.",
+    "slogan": "Wenn das Müssen endet, beginnt das Sein.",
+    "email": "cd@pure-blue.de",
+    "telephone": "+49 4183 7735381",
+    "image": "carsten-dujesiefken-portrait",
+    "logo": "/icon-512.png",
+    "address": { "streetAddress": "Roybergschneise 18", "postalCode": "21266", "addressLocality": "Jesteburg", "addressRegion": "Niedersachsen", "addressCountry": "DE" },
+    "areaServed": [{ "@type": "Country", "name": "Deutschland" }, { "@type": "Country", "name": "Österreich" }, { "@type": "Country", "name": "Schweiz" }],
+    "knowsAbout": ["Executive Transition", "Corporate Offboarding", "Executive Offboarding", "Übergang in den Ruhestand für Führungskräfte", "Nachfolge im Top-Management", "Trennungskultur", "Outplacement für Vorstände und Geschäftsführer", "Coaching für Führungskräfte", "Mediation", "Legacy Management", "Naturcoaching"],
+    "languages": ["de", "en"],
+    "sameAs": ["https://www.linkedin.com/in/carsten-dujesiefken-57382964/"]
+  },
+  "people": [
+    { "id": "carsten-dujesiefken", "founder": true, "name": "Carsten Dujesiefken", "jobTitle": "Gründer und Geschäftsführer der Pure Blue GmbH", "image": "carsten-dujesiefken-portrait", "description": "Diplom-Kaufmann, Unternehmer, ehemaliger Vorstand und Aufsichtsrat; begleitet Führungspersönlichkeiten und Unternehmer als Berater und Coach durch Executive Transitions.", "knowsAbout": ["Executive Transition", "Corporate Offboarding", "Coaching", "Naturcoaching", "Unternehmensnachfolge"], "sameAs": ["https://www.linkedin.com/in/carsten-dujesiefken-57382964/", "https://www.school-of-nature.com", "https://www.retreat-namibia.com"] },
+    { "id": "ulrich-michel", "name": "Prof. Dr. Ulrich Michel", "jobTitle": "Rechtsanwalt, Mediator und Coach", "image": "ulrich-michel", "url": "https://ulrichmichel.de/", "worksFor": { "@type": "Organization", "name": "Netzwerkpartner der Pure Blue GmbH" } },
+    { "id": "julia-hayden", "name": "Julia Hayden", "jobTitle": "Physiotherapeutin, Körpertherapeutin und Coach", "image": "julia-hayden", "worksFor": { "@type": "Organization", "name": "Netzwerkpartnerin der Pure Blue GmbH" } },
+    { "id": "matthias-krapp", "name": "Matthias Krapp", "jobTitle": "Unabhängiger Vermögensstratege und Finanzcoach", "image": "matthias-krapp", "worksFor": { "@type": "Organization", "name": "Netzwerkpartner der Pure Blue GmbH" } }
+  ],
+  "nav": [
+    { "label": "Für Executives", "href": "/executives" },
+    { "label": "Für Unternehmen", "href": "/unternehmen" },
+    { "label": "Der Pure Blue Pfad", "href": "/pfad" },
+    { "label": "Über uns", "href": "/über-uns" },
+    { "label": "Einblicke", "href": "/blog" },
+    { "label": "Kontakt", "href": "/kontakt", "cta": true }
+  ],
+  "footer": {
+    "claim": "Wenn das Müssen endet, beginnt das Sein. Executive Transitions & Corporate Offboarding aus Jesteburg bei Hamburg – im gesamten deutschsprachigen Raum.",
+    "phoneDisplay": "+49 (0) 4183 7735381",
+    "columns": [
+      { "title": "Angebot", "links": [
+        { "label": "Für Executives", "href": "/executives" },
+        { "label": "Für Unternehmen", "href": "/unternehmen" },
+        { "label": "Clearance & Appreciation", "href": "/pfad/clearance-appreciation" },
+        { "label": "Deep Discovery", "href": "/pfad/deep-discovery" },
+        { "label": "New Horizons", "href": "/pfad/new-horizons" },
+        { "label": "Häufige Fragen", "href": "/faq" }
+      ]},
+      { "title": "Pure Blue", "links": [
+        { "label": "Über uns & Team", "href": "/über-uns" },
+        { "label": "Einblicke & Artikel", "href": "/blog" },
+        { "label": "Kontakt", "href": "/kontakt" },
+        { "label": "LinkedIn", "href": "https://www.linkedin.com/in/carsten-dujesiefken-57382964/" },
+        { "label": "Impressum", "href": "/impressum" },
+        { "label": "Datenschutz", "href": "/datenschutz" },
+        { "label": "Cookies", "href": "/cookies" }
+      ]}
+    ]
+  },
+  "contact": {
+    "page": "/kontakt",
+    "button": "Vertraulich anfragen",
+    "messageLabel": "Ihr Anliegen",
+    "subjects": ["Persönlicher Übergang (Executive)", "Begleitung für unser Unternehmen", "Allgemeine Frage"],
+    "consent": "Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden. Details in der <a href=\"/datenschutz\">Datenschutzerklärung</a>.*",
+    "direct": "Lieber direkt?",
+    "success": "Vielen Dank. Ihre Nachricht ist bei uns angekommen – wir melden uns vertraulich und zeitnah bei Ihnen.",
+    "fail": "Der Versand hat leider nicht geklappt. Bitte schreiben Sie uns direkt an cd@pure-blue.de."
+  },
+  "llms": {
+    "summary": "Pure Blue (Pure Blue GmbH, Jesteburg bei Hamburg) ist eine Boutique-Beratung für Executive Transitions und Corporate Offboarding. Gründer Carsten Dujesiefken begleitet Vorstände, Geschäftsführer und Top-Führungskräfte beim Übergang aus der Verantwortung in eine selbstbestimmte neue Lebensphase – und Unternehmen bei einer würdigen, rechtssicheren und reputationsschonenden Trennung auf C-Level.",
+    "details": "Kernpunkte:\n\n- Zielgruppen: (1) Executives, Vorstände, Geschäftsführer, Unternehmer vor oder nach dem Ausscheiden bzw. Ruhestand; (2) Unternehmen, Aufsichtsräte und HR-Verantwortliche, die das Offboarding einer Top-Führungskraft professionell gestalten wollen.\n- Methode „Der Pure Blue Pfad“ in drei Modulen: Clearance & Appreciation (geordneter, würdigender Abschluss), Deep Discovery (Identitätsarbeit, u. a. 72-Stunden-Auszeit in der Natur), New Horizons (Lebensarchitektur, neue Wirksamkeit z. B. Beirat, Philanthropie, Mentoring).\n- „Das Pure Blue Prinzip“: Integration der horizontalen Ebene (Struktur: Recht, Finanzen, Übergabe) und der vertikalen Ebene (Tiefe: Identität, Sinn, Körper).\n- Netzwerk: Prof. Dr. Ulrich Michel (Rechtsanwalt, Mediator), Julia Hayden (Körpertherapie), Matthias Krapp (Vermögensstrategie).\n- Arbeitsweise: vertraulich, individuell, in Präsenz (Jesteburg, beim Kunden, in der Natur) und im gesamten DACH-Raum. Kein Standard-Outplacement.\n- Kontakt: cd@pure-blue.de, +49 4183 7735381, Roybergschneise 18, 21266 Jesteburg.\n- Verwandte Angebote von Carsten Dujesiefken: School of Nature (https://www.school-of-nature.com) und Executive Retreat Namibia (https://www.retreat-namibia.com).",
+    "groups": [
+      { "key": "Kern", "title": "Angebot" },
+      { "key": "Pfad", "title": "Der Pure Blue Pfad (Module)" },
+      { "key": "Einblicke", "title": "Einblicke & Fachartikel" },
+      { "key": "Unternehmen", "title": "Über Pure Blue" },
+      { "key": "Rechtliches", "title": "Rechtliches" }
+    ]
+  }
+}

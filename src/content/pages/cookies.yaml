@@ -1,0 +1,18 @@
+path: /cookies
+order: 92
+group: Rechtliches
+nav: Cookies
+title: "Cookie-Hinweis: Diese Website nutzt keine Cookies | Pure Blue"
+description: "Cookie-Hinweis der Pure Blue GmbH: Diese Website setzt keine Cookies und verwendet keine Tracking- oder Analyse-Tools. Kein Cookie-Banner nötig."
+priority: 0.2
+h1: Cookie-Hinweis
+blocks:
+  - type: prose
+    body: |
+      **Diese Website verwendet keine Cookies.**
+
+      Wir setzen weder technisch notwendige noch Marketing- oder Statistik-Cookies und verwenden keine Tracking-, Analyse- oder Werbedienste. Deshalb sehen Sie bei uns auch kein Cookie-Banner.
+
+      Schriften und Bilder werden direkt von unserem eigenen Server geladen. Details zur technischen Bereitstellung der Website finden Sie in unserer [Datenschutzerklärung](/datenschutz).
+
+      Falls Sie Cookies anderer Websites verwalten möchten, finden Sie die Einstellungen in Ihrem Browser meist unter „Einstellungen“ → „Datenschutz“.

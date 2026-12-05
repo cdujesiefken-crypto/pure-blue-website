@@ -1,0 +1,28 @@
+{
+  "iconBackground": "#123a5c",
+  "images": [
+    { "src": "714a53_e92a33b694bc4d62928b6c840dadf283~mv2.jpg", "name": "carsten-dujesiefken-portrait", "alt": "Carsten Dujesiefken, Gründer und Geschäftsführer der Pure Blue GmbH", "position": "top" },
+    { "src": "714a53_5acb51b544c34cb28c2622d9e9597ea2~mv2.jpg", "name": "carsten-dujesiefken", "alt": "Porträt von Carsten Dujesiefken, Berater und Coach für Executive Transitions", "position": "top" },
+    { "src": "714a53_699cab6a13ce47b487b81ef308a38102~mv2.jpg", "name": "carsten-dujesiefken-berater", "alt": "Carsten Dujesiefken, Initiator, Berater und Coach von Pure Blue", "position": "top" },
+    { "src": "714a53_5cdb08e04b2d46d2858e0d3ab9dbd8aa~mv2.jpg", "name": "ulrich-michel", "alt": "Prof. Dr. Ulrich Michel, Rechtsanwalt, Mediator und Coach", "position": "top" },
+    { "src": "714a53_9e4421f93a514b40a7ba9a5079971547~mv2.png", "name": "julia-hayden", "alt": "Julia Hayden, Physiotherapeutin, Körpertherapeutin und Coach", "position": "top" },
+    { "src": "714a53_f9c2cf5c1dcf4249802ffb72f6e33d5f~mv2.png", "name": "matthias-krapp", "alt": "Matthias Krapp, Finanzexperte und unabhängiger Vermögensstratege", "position": "top" },
+    { "src": "11062b_04074d1f90a143efad1c70f5fb786715f000.jpg", "name": "fuehrungskraft-am-fenster-skyline", "alt": "Führungskraft blickt in der Abenddämmerung aus einem Hochhausfenster über die Stadt" },
+    { "src": "714a53_248d096d7f084457ad5342e6b3a2c18d~mv2.png", "name": "executive-am-meer", "alt": "Mann sitzt am Strand auf einem Treibholzstamm und blickt auf das Meer – Aufbruch in eine neue Lebensphase" },
+    { "src": "714a53_6b87930a11df4e59be63627f39c504b8~mv2.png", "name": "leerer-konferenztisch-sonnenaufgang", "alt": "Aufgeräumter Konferenztisch vor bodentiefen Fenstern im Morgenlicht – Symbol für einen geordneten Abschluss" },
+    { "src": "nsplsh_6a33436a5a59636b4d3838~mv2.jpg", "name": "stiller-see-horizont", "alt": "Spiegelglatter See unter weitem blauem Himmel – Stille und Weite" },
+    { "src": "nsplsh_6330343736494155547a55~mv2_d_2048_1365_s_2.jpg", "name": "vogel-im-weiten-himmel", "alt": "Ein einzelner Vogel gleitet durch einen hellen, weiten Himmel – Sinnbild für Freiheit" },
+    { "src": "714a53_33aeae04c7834316b14cc8e0d1567bce~mv2.jpg", "name": "bergsee-spiegelung", "alt": "Bergsee mit Spiegelung der Berge im Morgendunst – die vertikale Ebene der Tiefe" },
+    { "src": "11062b_d19b87c357564d36bc6a6587387b75aa~mv2.jpg", "name": "bruecke-zwischen-hochhaeusern", "alt": "Zwei Menschen auf einer gläsernen Brücke zwischen zwei Gebäuden – der Übergang" },
+    { "src": "11062b_b599a1bf49ff4559ab5b5d6b5c09920b~mv2.jpeg", "name": "gespraech-zwei-executives", "alt": "Zwei erfahrene Führungskräfte im vertraulichen Gespräch vor einem Laptop" },
+    { "src": "nsplsh_0b87b32bed584f7d8349a5080028b96e~mv2.jpg", "name": "unterschrift-vertrag", "alt": "Hand mit Füllfederhalter unterschreibt ein Dokument – vertragliche Klarheit beim Ausscheiden" },
+    { "src": "nsplsh_14a3c37a4e534a849a41fd90e69b0199~mv2.jpg", "name": "glasfassade-abendhimmel", "alt": "Glasfassade eines Bürogebäudes vor Abendhimmel – Unternehmen und Institution" },
+    { "src": "11062b_423a83e900a6465ba0e17173335c9839f000.jpg", "name": "skyline-geschaeftsviertel", "alt": "Blick über ein Geschäftsviertel mit Bürotürmen" },
+    { "src": "nsplsh_615766376d6a77774a4a6f~mv2.jpg", "name": "gespraech-im-gruenen", "alt": "Zwei Personen im Gespräch im Freien, eine hält ein Tablet" },
+    { "src": "11062b_0c2fc4e8eb0a4c69bc9cb4f2b5c9f3b2~mv2.jpeg", "name": "chefbuero-mit-ausblick", "alt": "Leeres Chefbüro mit Laptop und Blick auf die Skyline" },
+    { "src": "1a47a30d6dc649e38430560bda36bc16.jpg", "name": "meeting-von-oben", "alt": "Besprechung an einem großen hellen Tisch, von oben fotografiert" },
+    { "src": "2733d3_29e5cf08999e434c9d71eb167eef5e4d~mv2.png", "name": "leeres-buero-offboarding", "alt": "Leeres, aufgeräumtes Büro mit Schreibtisch und Stuhl nach dem Auszug einer Führungskraft" },
+    { "src": "2733d3_45559673a0a24a9db42694629fd28d1c~mv2.png", "name": "arbeitsplatz-im-gruenen", "alt": "Laptop und Notizen auf einem Holztisch vor grünen Pflanzen im Gegenlicht" },
+    { "src": "2733d3_f43ef502cd3f4cbc9402993c8827bea6~mv2.png", "name": "glasfassaden-perspektive", "alt": "Blick zwischen zwei gläsernen Hochhausfassaden in den Himmel" }
+  ]
+}

@@ -1,0 +1,44 @@
+path: /pfad/new-horizons
+order: 7
+group: Pfad
+nav: "New Horizons"
+breadcrumb: [{ name: "Der Pure Blue Pfad", path: /pfad }]
+title: "New Horizons – Ihre neue Wirksamkeit gestalten | Pure Blue"
+description: "Modul 3 des Pure Blue Pfads: Vision, Lebensarchitektur und Vermächtnis für die Zeit nach der Top-Position – Beirat, Philanthropie, Mentoring oder Neues."
+summary: "Modul 3: Strategische Vision, Lebensarchitektur und Legacy – ein tragfähiges Drehbuch für die nächste Lebensphase."
+image: executive-am-meer
+blocks:
+  - type: hero
+    image: executive-am-meer
+    size: medium
+    eyebrow: "Modul 3 · Die Architektur der Zukunft"
+    title: "New Horizons"
+    lead: "Souveränität bedeutet, das nächste Kapitel nicht dem Zufall zu überlassen. In Modul 3 übersetzen wir Ihre Essenz in eine neue Form der Präsenz."
+  - type: text
+    title: "Horizonte jenseits des Müssens"
+    body: |
+      Aus der wiedergewonnenen Autonomie wächst neue Wirksamkeit. Gemeinsam entwerfen wir die Roadmap für Ihren neuen Weg – jenseits von Sachzwängen und fremden Erwartungen.
+
+      Sie destillieren Ihre Erfahrungen, Träume und Wünsche in neue Formen des Wirkens. Wir zeichnen den Weg in Horizonte, die nicht mehr durch das „Müssen“ definiert sind, sondern durch die sinnerfüllte Kraft Ihres Seins.
+    image: vogel-im-weiten-himmel
+  - type: cards
+    tone: tint
+    title: "Was in diesem Modul entsteht"
+    columns: 3
+    items:
+      - kicker: Die strategische Vision
+        title: "Ein Lebensmodell für Ihre Freiheit"
+        body: "Ob Beirat, Aufsichtsrat, Philanthropie, Mentoring, Investment oder ein völlig neuer Weg – wir geben der Vision Struktur."
+      - kicker: Die Lebensarchitektur
+        title: "Ein belastbares Gerüst"
+        body: "Wie sieht Ihr Alltag aus, wenn er nicht mehr fremdbestimmt ist? Wir bauen ein Gerüst für Ihre Zeit, Ihre Energie und Ihre Beziehungen."
+      - kicker: Das Vermächtnis
+        title: "Ihre Form der Wirksamkeit"
+        body: "Wie wollen Sie der Welt begegnen, wenn Sie nichts mehr beweisen müssen, aber alles geben können?"
+  - type: text
+    title: "Das Ergebnis"
+    body: "Ein konkretes, tragfähiges Drehbuch für Ihre Zukunft. Sie starten nicht in den Ruhestand, sondern in Ihre souveränste Lebensphase. Für Unternehmen: ein ehemaliger Executive, der zufrieden in ein neues Kapitel startet – der beste Botschafter Ihrer Arbeitgebermarke."
+  - type: cta
+    title: "Gestalten wir Ihren nächsten Horizont"
+    button: { label: "Vertrauliches Gespräch", href: /kontakt }
+    button2: { label: "Zurück zur Übersicht", href: /pfad }

@@ -1,0 +1,52 @@
+path: /pfad/clearance-appreciation
+order: 5
+group: Pfad
+nav: "Clearance & Appreciation"
+breadcrumb: [{ name: "Der Pure Blue Pfad", path: /pfad }]
+title: "Clearance & Appreciation – der geordnete Abschied | Pure Blue"
+description: "Modul 1 des Pure Blue Pfads: Ausscheiden aus der Top-Position sauber klären, das Lebenswerk würdigen und Altlasten lösen – für einen Abschied ohne Restschuld."
+summary: "Modul 1: Entflechtung von Person und Institution, Würdigung des Lebenswerks, Klärung strategischer, emotionaler und mentaler Altlasten."
+image: leerer-konferenztisch-sonnenaufgang
+blocks:
+  - type: hero
+    image: leerer-konferenztisch-sonnenaufgang
+    size: medium
+    eyebrow: "Modul 1 · Der geordnete Abschied"
+    title: "Clearance & Appreciation"
+    lead: "Bevor Neues entstehen kann, muss das Alte gewürdigt und geordnet werden. Modul 1 ist der „saubere Tisch“, den Sie brauchen, um innerlich frei zu werden."
+  - type: text
+    title: "Warum der Abschluss über die Zukunft entscheidet"
+    body: |
+      Wer eine Top-Position verlässt, nimmt mehr mit als Erfahrung: offene Konflikte, unausgesprochene Kränkungen, ungeklärte Fragen zu Vertrag, Vermögen und Nachfolge. Was nicht geordnet ist, besetzt die Zukunft.
+
+      In **Clearance & Appreciation** moderieren wir beides: die *horizontale* Klärung Ihres Ausscheidens – unaufgeregt und mit sicherem Blick für die Struktur – und die *vertikale* Würdigung des Geleisteten. Wir begleiten Sie dabei, die Ernte einzufahren, die Fäden zu entflechten und das Feld so zu hinterlassen, dass Sie in Frieden und Freiheit gehen können.
+    image: unterschrift-vertrag
+  - type: cards
+    tone: tint
+    title: "Die drei Bewegungen dieses Moduls"
+    columns: 3
+    items:
+      - kicker: Die Entflechtung
+        title: "Amt und Mensch trennen"
+        body: "Wir lösen Ihre Identität methodisch von der Institution. Wer sind Sie ohne die Visitenkarte? Für Unternehmen bedeutet das: eine saubere Übergabe der institutionellen Rolle."
+      - kicker: Die Würdigung
+        title: "Das Lebenswerk als Fundament"
+        body: "Wir blicken auf Ihr Lebenswerk – nicht als Bilanz, sondern als Fundament. Was bleibt, wenn der Titel geht? Moderierte Anerkennung verhindert emotionale Eskalation."
+      - kicker: Die Bereinigung
+        title: "Frieden mit der Vergangenheit"
+        body: "Wir klären strategische, emotionale und mentale Altlasten – bei Bedarf mit Mediation, rechtlicher und finanzieller Expertise aus unserem Netzwerk."
+  - type: text
+    title: "Das Ergebnis"
+    body: "Sie gehen nicht *weg von* etwas, sondern als freier Mensch – ohne Reue und mit erhobenem Haupt. Für das Unternehmen entsteht ein reibungsloser, einvernehmlicher Austritt, der die Handlungsfähigkeit wahrt."
+    button: { label: "Weiter zu Modul 2: Deep Discovery", href: /pfad/deep-discovery }
+  - type: faq
+    tone: tint
+    title: Fragen zu Clearance & Appreciation
+    items:
+      - q: "Ersetzt das Modul eine anwaltliche Beratung zum Aufhebungsvertrag?"
+        a: "Nein. Wir moderieren den Prozess und schaffen die innere Klarheit für gute Entscheidungen. Rechtliche Fragen klären Sie mit Ihrer Anwältin oder Ihrem Anwalt – auf Wunsch mit Prof. Dr. Ulrich Michel aus unserem Netzwerk."
+      - q: "Was, wenn der Abschied nicht freiwillig ist?"
+        a: "Gerade dann ist dieses Modul wertvoll. Kränkung und Konflikt brauchen einen geschützten Raum, damit sie nicht in Rechtsstreit oder öffentliches Nachtreten münden."
+  - type: cta
+    title: "Den eigenen Abschied souverän gestalten"
+    button: { label: "Vertrauliches Gespräch", href: /kontakt }

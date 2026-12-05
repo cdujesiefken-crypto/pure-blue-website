@@ -1,0 +1,41 @@
+path: /faq
+order: 25
+group: Kern
+nav: "Häufige Fragen"
+title: "FAQ: Executive Transition & Corporate Offboarding | Pure Blue"
+description: "Antworten auf häufige Fragen zu Executive Transition, Corporate Offboarding, Ablauf, Dauer, Kosten, Vertraulichkeit und der Zusammenarbeit mit Pure Blue."
+summary: "Sammlung häufiger Fragen und Antworten zu Angebot, Ablauf, Zielgruppen, Ort, Dauer und Vertraulichkeit."
+image: gespraech-zwei-executives
+h1: "Häufige Fragen"
+blocks:
+  - type: faq
+    title: "Über Pure Blue"
+    items:
+      - q: "Was macht Pure Blue?"
+        a: "Pure Blue (Pure Blue GmbH, Jesteburg bei Hamburg) begleitet Top-Führungskräfte beim Übergang aus ihrer Funktion in eine neue, selbstbestimmte Lebensphase (Executive Transition) und Unternehmen beim würdigen, reputationssicheren Ausscheiden von Führungskräften (Corporate Offboarding)."
+      - q: "Wer steht hinter Pure Blue?"
+        a: "Gründer und Geschäftsführer ist Carsten Dujesiefken – Diplom-Kaufmann, Unternehmer, ehemaliger Vorstand und Aufsichtsrat, Coach und Naturmentor. Er arbeitet mit einem Netzwerk aus Recht und Mediation (Prof. Dr. Ulrich Michel), Körpertherapie (Julia Hayden) und Vermögensstrategie (Matthias Krapp)."
+      - q: "Für wen ist das Angebot gedacht?"
+        a: "Für Vorstände, Geschäftsführerinnen und Geschäftsführer, Unternehmer und Top-Führungskräfte vor oder nach dem Ausscheiden – sowie für Aufsichtsräte, Gesellschafter und HR-Verantwortliche, die einen Führungswechsel professionell gestalten wollen."
+  - type: faq
+    tone: tint
+    title: "Ablauf & Methode"
+    items:
+      - q: "Wie läuft eine Begleitung ab?"
+        a: "Nach einem vertraulichen Erstgespräch durchlaufen wir individuell den Pure Blue Pfad: Clearance & Appreciation (geordneter Abschluss), Deep Discovery (Identitätsarbeit, u. a. in der Natur) und New Horizons (Gestaltung der neuen Lebensphase)."
+      - q: "Was ist das Pure Blue Prinzip?"
+        a: "Die Integration zweier Ebenen: der horizontalen (Struktur – Ausstieg, Recht, Finanzen, Übergabe) und der vertikalen (Tiefe – Identität, Sinn, Körper). Erst beides zusammen ergibt einen vollständigen Übergang."
+      - q: "Wie lange dauert die Begleitung?"
+        a: "In der Regel mehrere Monate. Umfang, Takt und Formate legen wir individuell fest."
+      - q: "Was kostet die Begleitung?"
+        a: "Die Investition richtet sich nach Umfang und Formaten und wird nach dem Erstgespräch individuell vereinbart. Das Erstgespräch ist unverbindlich."
+  - type: faq
+    title: "Ort & Vertraulichkeit"
+    items:
+      - q: "Wo findet die Zusammenarbeit statt?"
+        a: "In Jesteburg bei Hamburg, an einem Ort Ihrer Wahl, per Video und in der Natur – im gesamten deutschsprachigen Raum. Für ein Gruppenformat in der Wüste gibt es das Executive Retreat Namibia."
+      - q: "Wie wird Vertraulichkeit sichergestellt?"
+        a: "Diskretion ist Grundlage unserer Arbeit. Identität und Situation unserer Klientinnen und Klienten bleiben in jeder Phase vertraulich; Partner aus dem Netzwerk werden nur mit Ihrem Einverständnis einbezogen."
+  - type: cta
+    title: "Ihre Frage war nicht dabei?"
+    button: { label: "Direkt fragen", href: /kontakt }

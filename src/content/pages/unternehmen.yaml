@@ -1,0 +1,105 @@
+path: /unternehmen
+order: 3
+group: Kern
+nav: Für Unternehmen
+title: "Corporate Offboarding für Top-Führungskräfte | Pure Blue"
+description: "Executive Offboarding mit Würde: Pure Blue begleitet Unternehmen beim Ausscheiden von Vorständen und Geschäftsführern – reputationssicher, diskret, rechtlich klar."
+summary: "Angebot für Unternehmen, Aufsichtsräte und HR: strategisches Offboarding und Trennungskultur auf C-Level – mehr als Outplacement."
+image: glasfassade-abendhimmel
+jsonld:
+  - "@type": Service
+    "@id": "{{url}}#service"
+    name: "Corporate Offboarding & Trennungskultur auf C-Level"
+    serviceType: "Executive Offboarding"
+    description: "Begleitung von Unternehmen beim Ausscheiden von Vorständen, Geschäftsführern und Top-Führungskräften: geordneter, einvernehmlicher Austritt, Stabilisierung der ausscheidenden Person und Legacy Management zum Schutz von Reputation und Arbeitgebermarke."
+    provider: { "@id": "{{site}}/#organization" }
+    areaServed: ["DE", "AT", "CH"]
+    audience: { "@type": "BusinessAudience", audienceType: "Unternehmen, Aufsichtsräte, Gesellschafter und HR-Verantwortliche" }
+    url: "{{url}}"
+blocks:
+  - type: hero
+    image: glasfassade-abendhimmel
+    size: medium
+    eyebrow: Corporate Offboarding
+    title: "Strategisches Offboarding & Trennungskultur auf C-Level"
+    lead: "Ein Wechsel in der Führungsetage ist weit mehr als eine personelle Veränderung – er ist eine Transformation im Kerngefüge der Institution. Wir sorgen dafür, dass die Ruhe im System gewahrt bleibt und der Übergang zur Quelle neuer Kraft wird, statt zum Risiko für Ihre Reputation."
+    button: { label: "Gespräch vereinbaren", href: /kontakt }
+
+  - type: text
+    eyebrow: Die exklusive Begleitung beim Ausscheiden von Führungskräften
+    title: "Reputation durch Wertschätzung"
+    body: |
+      „Wenn das Müssen endet, beginnt das Sein.“ Ein souveräner Abschied ist das letzte große Statement einer Führungskraft – und das erste Zeichen einer erstklassigen Unternehmenskultur.
+
+      Ein Wechsel an der Spitze ist ein sensibler Moment für Stabilität und Image Ihres Unternehmens. **Pure Blue bietet weit mehr als klassisches Outplacement:** Wir sichern den Übergang an der Schnittstelle zwischen wirtschaftlicher Notwendigkeit und menschlicher Würde.
+
+      Wir begleiten Ihre ausscheidenden Executives dabei, ihre Rolle loszulassen, ohne Gesicht oder Orientierung zu verlieren.
+    list:
+      - "Minimierung rechtlicher Risiken und Konflikte"
+      - "Schutz der Reputation – nach innen und außen"
+      - "Ein klares, wertschätzendes Signal an die verbleibende Organisation"
+      - "Stärkung Ihrer Arbeitgebermarke auf C-Level-Niveau"
+    image: chefbuero-mit-ausblick
+
+  - type: steps
+    tone: tint
+    eyebrow: Unser Vorgehen
+    title: "Drei Phasen für einen souveränen Übergang"
+    items:
+      - kicker: Prozessuale Sicherheit und wertschätzender Abschluss
+        title: Clearance & Appreciation
+        body: "In der ersten Phase geht es um die Befriedung des Status quo. Wir sorgen dafür, dass der Austritt nicht als Bruch, sondern als geordneter Abschluss wahrgenommen wird."
+        list:
+          - "**Strategische Entflechtung:** Wir unterstützen die Führungskraft dabei, die institutionelle Rolle sauber zu übergeben."
+          - "**Konsens-Ebene:** Durch Arbeit an der inneren Haltung reduzieren wir Widerstände und fördern eine lösungsorientierte Trennung."
+          - "**Würdigung:** Wir moderieren die Anerkennung des Geleisteten, um eine emotionale Eskalation zu vermeiden."
+          - "**Ergebnis:** Ein reibungsloser, einvernehmlicher Austritt, der die Handlungsfähigkeit des Unternehmens wahrt."
+        href: /pfad/clearance-appreciation
+      - kicker: Stabilisierung und Identitätsmanagement
+        title: Deep Discovery
+        body: "Ein Executive im „Vakuum“ ist ein Risiko für das Unternehmen. In dieser Phase stabilisieren wir die Persönlichkeit hinter der Funktion."
+        list:
+          - "**Krisenprävention:** Wir fangen den Identitätsverlust auf, der oft zu unbedachten Handlungen oder öffentlichem Nachtreten führt."
+          - "**Reflexion:** Die Führungskraft richtet ihre Energie nach innen statt gegen die Organisation."
+          - "**Orientierung:** Die Trennung wird als Chance begriffen, nicht als Niederlage."
+          - "**Ergebnis:** Eine stabilisierte Führungskraft, die den Fokus auf die eigene Zukunft richtet."
+        href: /pfad/deep-discovery
+      - kicker: Zukunftssicherung und Legacy Management
+        title: New Horizons
+        body: "Souveränität endet nicht am Tag des Ausscheidens. Wir sorgen dafür, dass der „Second Peak“ der Führungskraft im Einklang mit den Werten Ihres Hauses steht."
+        list:
+          - "**Post-Mandats-Strategie:** Neue Perspektiven wie Beirat, Philanthropie oder Investment, die die Expertise würdigen."
+          - "**Reputation & Marke:** Ein ehemaliger Executive, der zufrieden in ein neues Kapitel startet, ist der beste Botschafter Ihrer Arbeitgebermarke."
+          - "**Stabübergabe:** Wir begleiten den mentalen Prozess der Nachfolge aus Sicht des Ausscheidenden."
+          - "**Ergebnis:** Ein nachhaltig positiver Abschluss, der Ihr Employer Branding stärkt."
+        href: /pfad/new-horizons
+
+  - type: cards
+    eyebrow: Für wen
+    title: "Typische Auftraggeber"
+    columns: 3
+    items:
+      - title: Aufsichtsräte & Gesellschafter
+        body: "Beim Ausscheiden von Vorständen und Geschäftsführern – geplant, vorzeitig oder im Konfliktfall."
+      - title: HR & Personalvorstand
+        body: "Als vertrauliche Ergänzung zu Aufhebungsvertrag, Nachfolgeplanung und Kommunikation."
+      - title: Familienunternehmen
+        body: "Bei der Übergabe an die nächste Generation oder an ein Fremdmanagement – inklusive Mediation."
+
+  - type: faq
+    tone: tint
+    title: Häufige Fragen zum Corporate Offboarding
+    items:
+      - q: "Was ist Corporate Offboarding für Führungskräfte?"
+        a: "Corporate Offboarding bezeichnet die strukturierte Begleitung des Ausscheidens einer Führungskraft aus dem Unternehmen. Auf C-Level geht es dabei nicht nur um Übergabe und Formalitäten, sondern um Reputation, Kultur, Konfliktvermeidung und die Stabilität der Organisation. Pure Blue begleitet diesen Prozess – vertraulich und mit Blick auf Mensch und Institution."
+      - q: "Worin unterscheidet sich das von Outplacement?"
+        a: "Outplacement unterstützt meist bei der Suche nach einer neuen Position. Pure Blue richtet sich an Executives, für die ein neuer Lebensabschnitt beginnt, und an Unternehmen, die diesen Abschied als Ausdruck ihrer Kultur gestalten wollen. Wir verbinden prozessuale Klarheit mit persönlicher Stabilisierung und der Entwicklung einer Post-Mandats-Perspektive."
+      - q: "Wie schützt eine Begleitung die Reputation des Unternehmens?"
+        a: "Ausscheidende Führungskräfte im Identitätsvakuum neigen zu Konflikten, Rechtsstreitigkeiten oder öffentlichem Nachtreten. Indem wir Würdigung, Konsens und Orientierung ermöglichen, wird der Abschied zu einem Signal von Professionalität und Kontinuität – nach innen wie nach außen."
+      - q: "Arbeiten Sie auch mit unserer Rechtsabteilung zusammen?"
+        a: "Ja. Wir ersetzen keine Rechtsberatung des Unternehmens, sondern ergänzen sie. Mit Prof. Dr. Ulrich Michel (Rechtsanwalt, Wirtschaftsmediator) steht bei Bedarf ein erfahrener Partner für Verhandlung und Mediation zur Verfügung."
+
+  - type: cta
+    title: "Ihr nächster Schritt"
+    body: "Diskretion ist die Basis unserer Zusammenarbeit. Klären wir in einem vertraulichen Gespräch, wie wir Ihre Trennungsprozesse auf ein neues Niveau der Souveränität heben."
+    button: { label: "Gespräch vereinbaren", href: /kontakt }

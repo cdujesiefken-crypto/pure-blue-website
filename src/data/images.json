@@ -1,0 +1,275 @@
+{
+  "carsten-dujesiefken-portrait": {
+    "name": "carsten-dujesiefken-portrait",
+    "alt": "Carsten Dujesiefken, Gründer und Geschäftsführer der Pure Blue GmbH",
+    "w": 1888,
+    "h": 1262,
+    "widths": [
+      800,
+      1200,
+      1800,
+      1888
+    ]
+  },
+  "carsten-dujesiefken": {
+    "name": "carsten-dujesiefken",
+    "alt": "Porträt von Carsten Dujesiefken, Berater und Coach für Executive Transitions",
+    "w": 1558,
+    "h": 1208,
+    "widths": [
+      480,
+      800,
+      1200,
+      1558
+    ]
+  },
+  "carsten-dujesiefken-berater": {
+    "name": "carsten-dujesiefken-berater",
+    "alt": "Carsten Dujesiefken, Initiator, Berater und Coach von Pure Blue",
+    "w": 1733,
+    "h": 1474,
+    "widths": [
+      480,
+      800,
+      1200,
+      1733
+    ]
+  },
+  "ulrich-michel": {
+    "name": "ulrich-michel",
+    "alt": "Prof. Dr. Ulrich Michel, Rechtsanwalt, Mediator und Coach",
+    "w": 1558,
+    "h": 1208,
+    "widths": [
+      480,
+      800,
+      1200,
+      1558
+    ]
+  },
+  "julia-hayden": {
+    "name": "julia-hayden",
+    "alt": "Julia Hayden, Physiotherapeutin, Körpertherapeutin und Coach",
+    "w": 406,
+    "h": 384,
+    "widths": [
+      406
+    ]
+  },
+  "matthias-krapp": {
+    "name": "matthias-krapp",
+    "alt": "Matthias Krapp, Finanzexperte und unabhängiger Vermögensstratege",
+    "w": 1986,
+    "h": 1517,
+    "widths": [
+      800,
+      1200,
+      1800,
+      1986
+    ]
+  },
+  "fuehrungskraft-am-fenster-skyline": {
+    "name": "fuehrungskraft-am-fenster-skyline",
+    "alt": "Führungskraft blickt in der Abenddämmerung aus einem Hochhausfenster über die Stadt",
+    "w": 2400,
+    "h": 1350,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "executive-am-meer": {
+    "name": "executive-am-meer",
+    "alt": "Mann sitzt am Strand auf einem Treibholzstamm und blickt auf das Meer – Aufbruch in eine neue Lebensphase",
+    "w": 2400,
+    "h": 1309,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "leerer-konferenztisch-sonnenaufgang": {
+    "name": "leerer-konferenztisch-sonnenaufgang",
+    "alt": "Aufgeräumter Konferenztisch vor bodentiefen Fenstern im Morgenlicht – Symbol für einen geordneten Abschluss",
+    "w": 2400,
+    "h": 1309,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "stiller-see-horizont": {
+    "name": "stiller-see-horizont",
+    "alt": "Spiegelglatter See unter weitem blauem Himmel – Stille und Weite",
+    "w": 2400,
+    "h": 1800,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "vogel-im-weiten-himmel": {
+    "name": "vogel-im-weiten-himmel",
+    "alt": "Ein einzelner Vogel gleitet durch einen hellen, weiten Himmel – Sinnbild für Freiheit",
+    "w": 2048,
+    "h": 1365,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2048
+    ]
+  },
+  "bergsee-spiegelung": {
+    "name": "bergsee-spiegelung",
+    "alt": "Bergsee mit Spiegelung der Berge im Morgendunst – die vertikale Ebene der Tiefe",
+    "w": 2400,
+    "h": 3600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "bruecke-zwischen-hochhaeusern": {
+    "name": "bruecke-zwischen-hochhaeusern",
+    "alt": "Zwei Menschen auf einer gläsernen Brücke zwischen zwei Gebäuden – der Übergang",
+    "w": 2400,
+    "h": 3600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "gespraech-zwei-executives": {
+    "name": "gespraech-zwei-executives",
+    "alt": "Zwei erfahrene Führungskräfte im vertraulichen Gespräch vor einem Laptop",
+    "w": 2400,
+    "h": 1600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "unterschrift-vertrag": {
+    "name": "unterschrift-vertrag",
+    "alt": "Hand mit Füllfederhalter unterschreibt ein Dokument – vertragliche Klarheit beim Ausscheiden",
+    "w": 2400,
+    "h": 1602,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "glasfassade-abendhimmel": {
+    "name": "glasfassade-abendhimmel",
+    "alt": "Glasfassade eines Bürogebäudes vor Abendhimmel – Unternehmen und Institution",
+    "w": 2400,
+    "h": 1600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "skyline-geschaeftsviertel": {
+    "name": "skyline-geschaeftsviertel",
+    "alt": "Blick über ein Geschäftsviertel mit Bürotürmen",
+    "w": 2400,
+    "h": 1350,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "gespraech-im-gruenen": {
+    "name": "gespraech-im-gruenen",
+    "alt": "Zwei Personen im Gespräch im Freien, eine hält ein Tablet",
+    "w": 2400,
+    "h": 1597,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "chefbuero-mit-ausblick": {
+    "name": "chefbuero-mit-ausblick",
+    "alt": "Leeres Chefbüro mit Laptop und Blick auf die Skyline",
+    "w": 2400,
+    "h": 1600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "meeting-von-oben": {
+    "name": "meeting-von-oben",
+    "alt": "Besprechung an einem großen hellen Tisch, von oben fotografiert",
+    "w": 2400,
+    "h": 1600,
+    "widths": [
+      800,
+      1200,
+      1800,
+      2400
+    ]
+  },
+  "leeres-buero-offboarding": {
+    "name": "leeres-buero-offboarding",
+    "alt": "Leeres, aufgeräumtes Büro mit Schreibtisch und Stuhl nach dem Auszug einer Führungskraft",
+    "w": 1344,
+    "h": 768,
+    "widths": [
+      480,
+      800,
+      1200,
+      1344
+    ]
+  },
+  "arbeitsplatz-im-gruenen": {
+    "name": "arbeitsplatz-im-gruenen",
+    "alt": "Laptop und Notizen auf einem Holztisch vor grünen Pflanzen im Gegenlicht",
+    "w": 1344,
+    "h": 768,
+    "widths": [
+      480,
+      800,
+      1200,
+      1344
+    ]
+  },
+  "glasfassaden-perspektive": {
+    "name": "glasfassaden-perspektive",
+    "alt": "Blick zwischen zwei gläsernen Hochhausfassaden in den Himmel",
+    "w": 1344,
+    "h": 768,
+    "widths": [
+      480,
+      800,
+      1200,
+      1344
+    ]
+  }
+}

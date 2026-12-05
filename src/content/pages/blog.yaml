@@ -1,0 +1,15 @@
+path: /blog
+order: 29
+group: Einblicke
+nav: "Einblicke & Artikel"
+title: "Einblicke: Executive Transition & Offboarding | Pure Blue"
+description: "Fachartikel und Einblicke zu Executive Transitions, Corporate Offboarding, Trennungskultur und dem Übergang von Führungskräften in eine neue Lebensphase."
+summary: "Übersicht aller Fachartikel und Einblicke."
+image: glasfassaden-perspektive
+pageType: CollectionPage
+h1: "Einblicke & Fachartikel"
+blocks:
+  - type: text
+    body: "Gedanken, Leitfäden und Hintergründe zum Übergang aus der Verantwortung – für Executives und für Unternehmen, die Führungswechsel mit Würde gestalten wollen."
+  - type: posts
+    group: Einblicke

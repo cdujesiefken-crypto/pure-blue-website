@@ -1,0 +1,76 @@
+path: /über-uns
+order: 20
+group: Unternehmen
+nav: Über uns
+title: "Über Pure Blue – Carsten Dujesiefken & Netzwerk | Pure Blue"
+description: "Pure Blue verbindet unternehmerische Erfahrung mit Tiefe: Gründer Carsten Dujesiefken und ein Netzwerk aus Recht, Mediation, Körpertherapie und Finanzen."
+summary: "Gründer Carsten Dujesiefken (Diplom-Kaufmann, ehemaliger Vorstand und Aufsichtsrat) und das Expertennetzwerk von Pure Blue."
+image: carsten-dujesiefken-portrait
+pageType: AboutPage
+blocks:
+  - type: hero
+    image: stiller-see-horizont
+    size: medium
+    eyebrow: Über uns
+    title: "Expertise & Resonanz"
+    lead: "Souveränität in der Transition entsteht dort, wo jahrzehntelange Erfahrung auf die Bereitschaft zur inneren Wandlung trifft. Pure Blue wurde gegründet, um den Übergang in den Führungsebenen nicht nur prozessual zu begleiten, sondern als fundamentale Neuausrichtung von Körper, Geist und Seele zu gestalten."
+
+  - type: cards
+    columns: 3
+    items:
+      - kicker: Erfahrung & Tiefgang
+        title: "Ein Partner, der die Einsamkeit an der Spitze kennt"
+        body: "Wahrer Wandel braucht ein Gegenüber, das die Einsamkeit persönlicher Entscheidungen und die Komplexität von Systemen aus eigener Erfahrung kennt. Wir verbinden die strukturelle Klarheit des Offboardings mit der nötigen Stille für die Arbeit an der eigenen Identität – weit über klassisches Coaching und Beratung hinaus."
+      - kicker: Struktur & Präzision
+        title: "Ein guter Abschied verträgt keine Unschärfen"
+        body: "Der Start in ein neues Leben noch viel weniger. Pure Blue greift auf ein Netzwerk spezialisierter Partner zurück und bündelt Expertise in Coaching, Strategie, Mediation, Recht, Gesundheit und Finanzen – ein belastbares Fundament für einen wertschätzenden Übergang."
+      - kicker: Raum & Weite
+        title: "Diskretion als Fundament"
+        body: "Wir arbeiten ausschließlich in einem geschützten, exklusiven Rahmen – in unseren Räumen, an Ihrem Lieblingsplatz und sehr gerne in der Natur: an einem See, im Wald oder auf einem Berg. So entsteht Raum für Themen, die keine öffentliche Bühne vertragen."
+
+  - type: text
+    tone: tint
+    eyebrow: Gründer & Geschäftsführer
+    title: "Carsten Dujesiefken"
+    image: carsten-dujesiefken-portrait
+    imageSide: left
+    body: |
+      *Diplom-Kaufmann, Unternehmer, Coach & Berater*
+
+      Es gab diesen einen Moment vor bald 15 Jahren in einem Frankfurter Hotel. Ich stieg die Treppen zu einer Konferenz hinauf und spürte mit physischer Gewissheit: Wenn ich diesen Weg so weitergehe, wird meine Seele sterben. Das Leben hinter einer schönen Fassade ließ keinen Raum mehr für das innere Leben. Institution und Rolle gaben mir keine Heimat mehr. Ich musste mein Leben von Grund auf neu ordnen.
+
+      Als Diplom-Kaufmann, ehemaliger Vorstand und Aufsichtsrat kenne ich die notwendige Nüchternheit der Business-Welt und ihrer Kontexte sehr gut. Doch erst durch einen radikalen Rückzug in die Stille der Natur habe ich gelernt, dass ein erfülltes Leben mehr erfordert als strategische Präzision, schnelles Glück und materiellen Wohlstand.
+
+      Heute begleite ich Führungspersönlichkeiten und Unternehmer an genau dieser Schwelle. Ich verbinde die Erfahrung intensiver Jahre an der Spitze von Unternehmen mit der archaischen Kraft der uns innewohnenden Essenz. Ich nenne es **vertikale Souveränität** – die Fähigkeit, aus der eigenen Quelle heraus zu wirken, wenn das alte Müssen endet und ein neues Sein beginnt.
+
+      Carsten Dujesiefken ist außerdem Gründer der [School of Nature](https://www.school-of-nature.com) und Mitinitiator des [Executive Retreat Namibia](https://www.retreat-namibia.com).
+
+  - type: team
+    eyebrow: Meet the Team
+    title: "Handverlesene Expertise im Netzwerk"
+    intro: "Je nach Situation ergänzen erfahrene Partnerinnen und Partner den Prozess – immer abgestimmt, immer aus einer Hand."
+    members:
+      - id: ulrich-michel
+        name: Prof. Dr. Ulrich Michel
+        role: Rechtsanwalt, Mediator, Coach
+        image: ulrich-michel
+        body: "Ich begleite Menschen und Organisationen in Anliegen, die meine Erfahrung als Wirtschaftsanwalt ebenso erfordern wie meine Kompetenzen als Mediator, Prozessmoderator und Coach: die Lösung komplexer Konflikte, anspruchsvolle Verhandlungen sowie persönliche und organisationale Entwicklungsprozesse."
+        link: https://ulrichmichel.de/
+      - id: julia-hayden
+        name: Julia Hayden
+        role: Physiotherapeutin, Körpertherapeutin, Gesundheitsexpertin, Coach
+        image: julia-hayden
+        body: |
+          Ich bin Körperflüsterin. Seit über zwei Jahrzehnten widme ich mich der Kunst, die feinen Botschaften zu lesen, die im Gewebe und im Wesen des Menschen gespeichert sind. Ich verwebe tiefes anatomisches Wissen mit der Stille energetischer Begleitung, um festgewordene Strukturen und alte Lasten in lebendiges Potenzial zu wandeln.
+
+          Körperliche Beschwerden betrachte ich nicht als Defekt, sondern als Ruf des Systems nach innerer Ordnung. Im Hayden-Modell habe ich diesen Pfad der Selbstheilung als Kompendium zusammengeführt und lehre ihn weltweit.
+      - id: matthias-krapp
+        name: Matthias Krapp
+        role: Finanzexperte, Bankkaufmann, Dipl.-Bankbetriebswirt, Finanzcoach
+        image: matthias-krapp
+        body: "Ich bin Unternehmer und unabhängiger Vermögensstratege. Seit über 40 Jahren begleite ich Menschen in Führung und Verantwortung durch die Komplexität finanzieller Grundsatzentscheidungen – wissenschaftlich fundiert und mit Blick auf die weite Sicht. In Phasen des Übergangs schaffe ich Raum für ökonomische Klarheit und Entscheidungen, die wirklich tragen: als Unternehmer für Unternehmer, vor allem aber als Mensch für den Menschen."
+
+  - type: cta
+    title: "Lernen wir uns kennen"
+    body: "Ein erstes Gespräch ist vertraulich und unverbindlich."
+    button: { label: "Kontakt aufnehmen", href: /kontakt }

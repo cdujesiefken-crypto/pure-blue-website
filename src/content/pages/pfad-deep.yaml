@@ -1,0 +1,52 @@
+path: /pfad/deep-discovery
+order: 6
+group: Pfad
+nav: "Deep Discovery"
+breadcrumb: [{ name: "Der Pure Blue Pfad", path: /pfad }]
+title: "Deep Discovery – 72 Stunden Stille in der Natur | Pure Blue"
+description: "Modul 2 des Pure Blue Pfads: Identitätsarbeit jenseits der Funktion – mit 72 Stunden radikaler Stille in der Natur, vertikaler Arbeit und Mentoring."
+summary: "Modul 2: Identitätsarbeit, u. a. 72-Stunden-Auszeit in unberührter Natur; Freilegung von Motiven und Essenz für die zweite Lebenshälfte."
+image: stiller-see-horizont
+blocks:
+  - type: hero
+    image: stiller-see-horizont
+    size: medium
+    eyebrow: "Modul 2 · Die Begegnung mit dem Kern"
+    title: "Deep Discovery"
+    lead: "Das archaische Herzstück unserer Arbeit. Wenn der Lärm der Business-Welt verstummt, wird die Stimme Ihres wahren Selbst hörbar."
+  - type: text
+    title: "Freilegung statt Optimierung"
+    body: |
+      In der Stille jenseits der Funktion wartet Ihre Essenz. Wir begleiten Sie als Mentoren in die Tiefe Ihrer Identität. Hier geht es nicht um Optimierung, sondern um Freilegung. Gemeinsam halten wir den Raum für das noch Unsichtbare, das in Ihnen werden will.
+
+      In der Resonanz mit der Natur und im ehrlichen Dialog finden wir das Fundament für Ihre **„Second Prime“**.
+    image: bergsee-spiegelung
+  - type: cards
+    tone: dark
+    title: "Drei Ebenen der Begegnung"
+    columns: 3
+    items:
+      - kicker: Die radikale Stille
+        title: "72 Stunden in der Natur"
+        body: "Keine Masken, keine Rollen, kein Protokoll – nur Sie und die Weite. Die Auszeit wird sorgfältig vorbereitet, sicher begleitet und gemeinsam ausgewertet."
+      - kicker: Die vertikale Arbeit
+        title: "Was Sie wirklich antreibt"
+        body: "Wir steigen tief in Ihre inneren Motive ab. Was treibt Sie an, wenn Prestige und Macht als Motoren wegfallen?"
+      - kicker: Die Essenz
+        title: "Die Quelle Ihrer Energie"
+        body: "Wir bergen, was Sie im Kern ausmacht – eine Energie, die unabhängig von äußeren Strukturen fließt."
+  - type: text
+    title: "Das Ergebnis"
+    body: "Ein unerschütterliches Bewusstsein über die eigene Identität – der Kompass, der Sie sicher über den „Second Peak“ führt. Für Unternehmen: eine psychologisch stabilisierte Führungskraft, die den Fokus auf die eigene Zukunft richtet, statt die Vergangenheit zu bekämpfen."
+    button: { label: "Weiter zu Modul 3: New Horizons", href: /pfad/new-horizons }
+  - type: faq
+    tone: tint
+    title: Fragen zu Deep Discovery
+    items:
+      - q: "Wo findet die Auszeit in der Natur statt?"
+        a: "An ausgewählten, geschützten Orten – etwa in Wäldern und an Seen in Norddeutschland oder Skandinavien. Ein intensives Gruppenformat in der Wüste bietet das Executive Retreat Namibia, das Carsten Dujesiefken mitgestaltet."
+      - q: "Ist das eine Therapie?"
+        a: "Nein. Deep Discovery ist ein begleiteter Entwicklungsprozess für gesunde, belastbare Menschen in einer Umbruchphase. Bei Bedarf beziehen wir körpertherapeutische Expertise ein."
+  - type: cta
+    title: "Bereit für die Begegnung mit dem Kern?"
+    button: { label: "Vertrauliches Gespräch", href: /kontakt }
