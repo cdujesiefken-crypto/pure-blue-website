@@ -26,7 +26,6 @@
     "MSG_INVALID": "Bitte prüfen Sie Ihre Angaben (Name, gültige E-Mail, Nachricht und Einwilligung).",
     "MSG_FAIL": "Der Versand hat leider nicht geklappt. Bitte schreiben Sie uns direkt an cd@pure-blue.de."
   },
-  // Variante A: Cloudflare Email Routing (Domain muss Email Routing aktiv haben, MAIL_TO als Ziel verifiziert)
-  "send_email": [{ "name": "MAIL", "destination_address": "cd@pure-blue.de" }],
+  // E-Mail-Versand wird nach Klärung des Mail-Anbieters ergänzt (siehe README)
   "observability": { "enabled": true }
 }
